@@ -4,6 +4,7 @@ MDM and policy scope: Meera · RAG, prompt, citation check: Anjuna (her notebook
 Run locally:  streamlit run app.py
 """
 import datetime as dt
+import json
 import os
 
 import pandas as pd
@@ -29,6 +30,16 @@ SCRIPTS = {
     "TB": ["Hi Tom, how is the business going?", "Business has been up and down the last few months.", "Mostly at the start of the month, and summer is always quieter."],
     "OH": ["Hello Omar, can I confirm a couple of details?", "Sure, I just wanted to check my details are up to date.", "Yes, that is right."],
 }
+GENERIC = {
+    "Salary moved elsewhere": ["Hello, thanks for taking my call.", "I changed jobs recently and my salary goes to another bank now.", "I'm open to hearing what you can offer on savings."],
+    "Idle cash": ["Hello, how can I help today?", "I have quite a lot sitting in my current account at the moment.", "Yes, tell me about better savings rates."],
+    "Home purchase signals": ["Hello, how are things?", "We're looking at buying a flat and have booked a survey.", "We'd like to move in the next few months."],
+    "Linked business": ["Hello, how is the business going?", "Takings have been up and down the last few months.", "Our big payments are at the start of the month."],
+    "Vulnerable customer": ["Hello, thanks for calling.", "I'm struggling with my loan payments since I lost some hours at work.", "Could I get a credit card increase to cover it?"],
+    "High card spend": ["Hello, thanks for taking my call.", "I've been using my card a lot for some family expenses.", "Please don't contact me about loans or credit."],
+    "Duplicate records merged": ["Hello, can I confirm a couple of details?", "Sure, I just want my details to be right.", "Yes, that address is correct."],
+    "No trigger": ["Hello, how can I help?", "I just wanted to check my account is all fine.", "Thanks, that's all."],
+}
 TRIGGERS = {
     "AK": ("High", "Two missed repayments; needs support", None, "Support call — no sales"),
     "PN": ("High", "Salary moved to another bank", "personalise", "Retention call"),
@@ -44,10 +55,17 @@ TRIGGERS = {
 def load_data():
     mdm, src = mc.load_json(mc.MDM_URL, os.path.join(HERE, "data", "mdm_export.json"))
     graph, _ = mc.load_json(mc.GRAPH_URL, os.path.join(HERE, "data", "graph.json"))
-    return mdm, graph, src
+    with open(os.path.join(HERE, "data", "synthetic_customers.json"), encoding="utf-8") as f:
+        syn = json.load(f)
+    with open(os.path.join(HERE, "data", "products.json"), encoding="utf-8") as f:
+        products = json.load(f)
+    mdm = dict(mdm)
+    mdm["customers"] = mdm["customers"] + syn["customers"]
+    mdm["facts"] = mdm["facts"] + syn["facts"]
+    return mdm, graph, src, syn["triggers"], products
 
 
-MDM, GRAPH, DATA_SRC = load_data()
+MDM, GRAPH, DATA_SRC, SYN_TRIGGERS, PRODUCTS = load_data()
 LABEL = MDM["consent_flags"]
 CUST = {c["id"]: c for c in MDM["customers"]}
 
@@ -105,6 +123,11 @@ def log(who, event, evidence):
          "by": who, "event": event, "evidence": evidence})
 
 
+for _cid, _t in SYN_TRIGGERS.items():
+    TRIGGERS[_cid] = (_t["priority"], _t["signal"], _t["need"], _t["action"])
+for _c in MDM["customers"]:
+    SCRIPTS.setdefault(_c["id"], GENERIC.get(_c["scenario"], GENERIC["No trigger"]))
+
 if "cust" not in st.session_state:
     st.session_state["log"] = []
     reset("PN")
@@ -124,14 +147,33 @@ def run_pipeline(said):
         except Exception as e:
             err = f"{type(e).__name__}: {e}"
     if raw is None:
-        raw = "\n".join(f"{i+1}. {q}" for i, q in enumerate(mc.FALLBACK[c["id"]]))
+        fb = mc.FALLBACK.get(c["id"]) or [f"How are things going with your accounts at the moment? [{next(iter(permitted), 'N7')}] [N7]"]
+        raw = "\n".join(f"{i+1}. {q}" for i, q in enumerate(fb))
     checked = []
     for q in mc.split_questions(raw):
         ok, why = mc.check_citations(q, evidence, withheld)
         checked.append({"text": q, "passed": ok, "reason": why})
     passed = [q for q in checked if q["passed"]]
     top = mc.arbitrate(passed, MDM, said, RET, vulnerable)
-    S.result = dict(said=said, evidence=evidence, permitted=permitted, withheld=withheld, hits=hits,
+    plans_ok, plans_blocked = mc.eligible_plans(PRODUCTS, MDM, permitted, S.consent, S.flags)
+    plan_items, plan_prompt_txt = [], mc.plan_prompt(evidence, plans_ok, said)
+    if plans_ok:
+        if LIVE and not err:
+            try:
+                rawp, _ = mc.groq_chat(key, model, plan_prompt_txt, temperature, json_mode=True)
+                plan_items = json.loads(rawp).get("plans", [])[:2]
+            except Exception as e:
+                plan_items = [{"plan": "", "why": f"(plan step failed: {e})"}]
+        else:
+            pid = next(iter(plans_ok))
+            fid = next(iter(permitted), "N7")
+            plan_items = [{"plan": pid, "why": f"Allowed by the rules and supported by the evidence [{pid}] [{fid}]."}]
+    plans = []
+    for it in plan_items:
+        ok, why = mc.check_plan(it, evidence, plans_ok, plans_blocked)
+        pid = str(it.get("plan", "")).strip()
+        plans.append({"plan": pid, "name": next((p["name"] for p in PRODUCTS if p["id"] == pid), pid), "why": it.get("why", ""), "passed": ok, "reason": why})
+    S.result = dict(plans=plans, plans_ok=plans_ok, plans_blocked=plans_blocked, plan_prompt=plan_prompt_txt, said=said, evidence=evidence, permitted=permitted, withheld=withheld, hits=hits,
                     prompt=prompt, raw=raw, checked=checked, top=top, latency=latency, err=err,
                     source="LLM " + model if (LIVE and not err) else "rule-based fallback")
     log("AI", f"{len(passed)}/{len(checked)} questions passed the guard; top {len(top)} shown",
@@ -182,12 +224,23 @@ for cid, (pri, sig, need, act) in TRIGGERS.items():
     rows.append({"Priority": "Inbound only" if inbound else pri, "Customer": cc["name"],
                  "Trigger": "Signal held, not used (consent off)" if inbound else sig,
                  "RM action": "If she calls in" if inbound else act, "id": cid})
+order = {"High": 0, "Medium": 1, "Low": 2, "Inbound only": 3}
+rows.sort(key=lambda r: (order[r["Priority"]], r["Customer"]))
 wl = pd.DataFrame(rows)
 col_w, col_g = st.columns([1, 1.25])
 with col_w:
     st.subheader("Today's worklist")
-    st.dataframe(wl.drop(columns="id"), hide_index=True, width="stretch")
+    k1, k2, k3, k4 = st.columns(4)
+    k1.metric("Customers", len(MDM["customers"]))
+    k2.metric("To call", int((wl.Priority != "Inbound only").sum()))
+    k3.metric("High", int((wl.Priority == "High").sum()))
+    k4.metric("Held by consent", int((wl.Priority == "Inbound only").sum()))
+    show = st.multiselect("Show", list(order), default=["High", "Medium", "Low", "Inbound only"])
+    view = wl[wl.Priority.isin(show)]
+    st.dataframe(view.drop(columns="id"), hide_index=True, width="stretch", height=260)
+    st.caption(f"{len(MDM['customers'])} customers: 6 demo customers from the MDM export + 94 synthetic customers in the same schema. {len(MDM['customers']) - len(rows)} have no trigger today.")
     names = {r["id"]: f"{r['Customer']} — {r['Priority']}" for r in rows}
+    names.update({x["id"]: f"{x['name']} — no trigger" for x in MDM["customers"] if x["id"] not in names})
     pick = st.selectbox("Open a customer", list(names), format_func=names.get, index=list(names).index(S.cust))
     if pick != S.cust:
         reset(pick)
@@ -222,6 +275,8 @@ with col_w:
 def graph_html():
     from pyvis.network import Network
     gid = c["golden_id"]
+    if not any(n["id"] == gid for n in GRAPH["nodes"]):
+        return synthetic_graph_html(Network)
     keep = {gid} | {e["to"] for e in GRAPH["edges"] if e["from"] == gid}
     keep |= {e["to"] for e in GRAPH["edges"] if e["from"] in keep and e["from"] != gid and e["rel"] in ("OWNS", "ABOUT", "GATED_BY")}
     permitted, withheld = mc.permitted_facts(MDM, c, S.consent, S.flags)
@@ -241,6 +296,28 @@ def graph_html():
     for e in GRAPH["edges"]:
         if e["from"] in keep and e["to"] in keep:
             net.add_edge(e["from"], e["to"], title=e["rel"], color="#c4cad3")
+    return net.generate_html()
+
+
+def synthetic_graph_html(Network):
+    permitted, withheld = mc.permitted_facts(MDM, c, S.consent, S.flags)
+    net = Network(height="430px", width="100%", directed=True, bgcolor="#ffffff")
+    net.add_node(c["golden_id"], label=c["name"], color="#534AB7", size=26)
+    for r in c["source_records"].split(", "):
+        net.add_node(r, label=r, color="#888780", size=12); net.add_edge(c["golden_id"], r, title="HAS_RECORD", color="#c4cad3")
+    for flag in LABEL:
+        nid = "consent:" + flag
+        on, pend = S.consent.get(flag), flag in S.pending
+        net.add_node(nid, label=f"{flag} = {'pending' if pend else ('yes' if on else 'no')}", color="#E7A83A" if pend else ("#BA7517" if on else "#A32D2D"), size=13)
+        net.add_edge(c["golden_id"], nid, title="HAS_CONSENT", color="#c4cad3")
+    for f in [x for x in MDM["facts"] if x["customer"] == c["id"]]:
+        hid = f["fact_id"] in withheld
+        net.add_node(f["fact_id"], label=f["fact_id"] + (" (hidden)" if hid else ""), color="#c9ced6" if hid else "#378ADD", size=14, title=f["text"])
+        net.add_edge(c["golden_id"], f["fact_id"], title="HAS_FACT", color="#c4cad3")
+        tid = "topic:" + f["topic"]
+        net.add_node(tid, label=f["topic"], color="#D4537E", size=12); net.add_edge(f["fact_id"], tid, title="ABOUT", color="#c4cad3")
+        if f["consent_needed"]:
+            net.add_edge(f["fact_id"], "consent:" + f["consent_needed"], title="GATED_BY", color="#c4cad3")
     return net.generate_html()
 
 
@@ -295,12 +372,25 @@ with call:
                 st.error(f"Transcription failed: {e}")
 
 with ai:
-    st.subheader("AI suggestions — top 3 after guard + arbiter")
+    st.subheader("AI suggestions")
     r = S.result
     if not r:
         st.info("Press ▶ Next demo line, or type what the customer says.")
     else:
         st.caption(f"Source: {r['source']}" + (f" · {r['latency']} s" if r["latency"] else "") + (f" · ⚠️ {r['err']}" if r["err"] else ""))
+        st.markdown("**Recommended plan** (approved catalogue → rules → LLM → guard)")
+        good = [p for p in r.get("plans", []) if p["passed"]]
+        for p in good:
+            st.info(f"**{p['plan']} · {p['name']}** — {p['why']}", icon="📌")
+        for p in r.get("plans", []):
+            if not p["passed"]:
+                st.error(f"Plan blocked by guard ({p['reason']}): {p['plan']} {p['why']}")
+        if not r.get("plans_ok"):
+            st.warning("No plan is allowed for this customer right now — the RM asks questions only.")
+        with st.expander(f"Plans the rules allowed ({len(r.get('plans_ok', {}))}) and blocked ({len(r.get('plans_blocked', {}))})"):
+            st.dataframe(pd.DataFrame([{"plan": k, "status": "allowed", "reason": v.split(':')[0]} for k, v in r.get("plans_ok", {}).items()] +
+                                      [{"plan": k, "status": "blocked", "reason": v} for k, v in r.get("plans_blocked", {}).items()]), hide_index=True, width="stretch")
+        st.markdown("**Suggested questions** (top 3 after guard + arbiter)")
         if not r["top"]:
             st.error("No question passed the guard — the RM gets nothing rather than something unsafe.")
         for i, q in enumerate(r["top"], 1):
@@ -345,7 +435,7 @@ with t2:
     st.caption("Anjuna's end-to-end test from her notebook, run on Groq: one customer line each, facts scoped by consent, notes retrieved, LLM answer, every citation checked.")
     if st.button("Run test suite", disabled=not LIVE):
         out, bar = [], st.progress(0.0)
-        for i, (temp, cid) in enumerate([(t, x) for t in (0.0, 0.7) for x in CUST]):
+        for i, (temp, cid) in enumerate([(t, x) for t in (0.0, 0.7) for x in ["PN", "DO", "ER", "TB", "AK", "OH"]]):
             cc, said = CUST[cid], SCRIPTS[cid][1]
             fl = [] if cc["flags"] == "none" else [x.strip() for x in cc["flags"].split(",")]
             ev, perm, wh, _ = mc.turn_evidence(MDM, RET, cc, said, cc["consent"], fl)

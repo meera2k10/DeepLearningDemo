@@ -128,8 +128,8 @@ def check_citations(text, evidence, withheld):
 def split_questions(text):
     out = []
     for line in (text or "").splitlines():
-        line = line.strip()
-        m = re.match(r"^(\d+)[\.\)]\s*(.+)$", line)
+        line = line.strip().replace("**", "")
+        m = re.match(r"^(?:(\d+)[\.\)]|[-•*])\s*(.+)$", line)
         if m:
             out.append(m.group(2).strip())
     if not out and text:
@@ -159,12 +159,14 @@ def arbitrate(questions, mdm, said, retriever, vulnerable, top=3):
 
 
 # ---------------------------------------------------------------- LLM on Groq
-def groq_chat(key, model, prompt, temperature=0.0, max_tokens=300, json_mode=False):
+def groq_chat(key, model, prompt, temperature=0.0, max_tokens=1500, json_mode=False):
     t0 = time.time()
     body = {"model": model, "temperature": temperature, "max_tokens": max_tokens,
             "messages": [{"role": "user", "content": prompt}]}
     if json_mode:
         body["response_format"] = {"type": "json_object"}
+    if "gpt-oss" in model:
+        body["reasoning_effort"] = "low"   # reasoning models: keep the thinking short so the answer fits
     r = requests.post(GROQ_CHAT, headers={"Authorization": f"Bearer {key.strip()}"}, json=body, timeout=60)
     if r.status_code != 200:
         try:
@@ -222,7 +224,7 @@ def detect_llm(key, model, text, flags_meaning):
         'Reply as JSON: {"changes":[{"flag":"<flag key>","value":true|false,"confidence":0-1}],'
         '"financial_difficulty":true|false}. Only include a flag if the customer clearly gave or withdrew it.'
     )
-    raw, _ = groq_chat(key, model, prompt, 0.0, 200, json_mode=True)
+    raw, _ = groq_chat(key, model, prompt, 0.0, 800, json_mode=True)
     d = json.loads(raw)
     ch = [c for c in d.get("changes", []) if c.get("flag") in flags_meaning and isinstance(c.get("value"), bool)]
     return ch, bool(d.get("financial_difficulty"))
@@ -240,3 +242,44 @@ FALLBACK = {
     "AK": ["How are you managing at the moment? I can put you in touch with our support team. [AK-1] [N5]"],
     "OH": ["Can I confirm your current address with you? [OH-2] [N7]"],
 }
+
+
+# ------------------------------------------------- recommended plans (rules first, then LLM)
+def eligible_plans(products, mdm, permitted, consent, flags):
+    """Rules decide which approved plans are allowed BEFORE the LLM sees them."""
+    topics = {f["topic"] for f in mdm["facts"] if f["fact_id"] in permitted}
+    vulnerable = is_vulnerable(flags)
+    ok, blocked = {}, {}
+    for p in products:
+        if p["id"] == "P6":
+            (ok if vulnerable else blocked).__setitem__(p["id"], p["name"] + ": " + p["terms"] if vulnerable else "only when the customer is in difficulty")
+            continue
+        if vulnerable and (p["promotional"] or p["topic"] == "Credit and borrowing"):
+            blocked[p["id"]] = "customer needs extra support: no sales"
+        elif p["needs"] and not consent.get(p["needs"], False):
+            blocked[p["id"]] = f"no consent: {mdm['consent_flags'][p['needs']]}"
+        elif p["topic"] not in topics and p["topic"] != "Service":
+            blocked[p["id"]] = "no allowed evidence for this topic"
+        else:
+            ok[p["id"]] = p["name"] + ": " + p["terms"]
+    return ok, blocked
+
+
+def plan_prompt(evidence, plans, said):
+    lines = ["You help a bank relationship manager choose which approved plan to discuss next.",
+             f'The customer just said: "{said}"',
+             "Choose up to 2 plans from APPROVED PLANS only. For each, give one sentence explaining why, citing the plan ID and the fact or note IDs it rests on in square brackets, e.g. [P1] [PN-2] [N2].",
+             "Never mention a plan that is not listed. Do not invent rates, numbers or facts.",
+             'Reply as JSON: {"plans":[{"plan":"P1","why":"... [P1] [PN-2]"}]}',
+             "APPROVED PLANS"] + [f"{k}: {v}" for k, v in plans.items()] + ["EVIDENCE"] + [f"{k}: {v}" for k, v in evidence.items()]
+    return "\n".join(lines)
+
+
+def check_plan(item, evidence, plans, blocked):
+    pid = str(item.get("plan", "")).strip()
+    why = str(item.get("why", ""))
+    if pid in blocked:
+        return False, f"plan {pid} is not allowed ({blocked[pid]})"
+    if pid not in plans:
+        return False, f"unknown plan {pid}"
+    return check_citations(why, {**evidence, **plans}, blocked)
