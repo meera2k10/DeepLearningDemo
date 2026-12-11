@@ -1,0 +1,6217 @@
+{
+ "customers": [
+  {
+   "id": "RQ",
+   "golden_id": "GC-00007",
+   "name": "Ravi Qureshi",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2000, CRM-300",
+   "synthetic": true
+  },
+  {
+   "id": "MU",
+   "golden_id": "GC-00008",
+   "name": "Daniel Brown",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2001, CRM-301",
+   "synthetic": true
+  },
+  {
+   "id": "DX",
+   "golden_id": "GC-00009",
+   "name": "Noor Smith",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Salary moved elsewhere",
+   "source_records": "CB-2002, CRM-302",
+   "synthetic": true
+  },
+  {
+   "id": "ZV",
+   "golden_id": "GC-00010",
+   "name": "James Brown",
+   "consent": {
+    "personalise": false,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "High card spend",
+   "source_records": "CB-2003, CRM-303",
+   "synthetic": true
+  },
+  {
+   "id": "FQ",
+   "golden_id": "GC-00011",
+   "name": "Omar Nair",
+   "consent": {
+    "personalise": false,
+    "offers": false,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2004, CRM-304",
+   "synthetic": true
+  },
+  {
+   "id": "VP",
+   "golden_id": "GC-00012",
+   "name": "Fatima Al Mansoori",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "No trigger",
+   "source_records": "CB-2005, CRM-305",
+   "synthetic": true
+  },
+  {
+   "id": "MH",
+   "golden_id": "GC-00013",
+   "name": "Hana Brown",
+   "consent": {
+    "personalise": false,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "in_arrears, needs_extra_support",
+   "scenario": "Vulnerable customer",
+   "source_records": "CB-2006, CRM-306",
+   "synthetic": true
+  },
+  {
+   "id": "KH",
+   "golden_id": "GC-00014",
+   "name": "Anika Chen",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2007, CRM-307",
+   "synthetic": true
+  },
+  {
+   "id": "DD",
+   "golden_id": "GC-00015",
+   "name": "Rahul Hussain",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "High card spend",
+   "source_records": "CB-2008, CRM-308",
+   "synthetic": true
+  },
+  {
+   "id": "SC",
+   "golden_id": "GC-00016",
+   "name": "Hassan Chen",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "No trigger",
+   "source_records": "CB-2009, CRM-309",
+   "synthetic": true
+  },
+  {
+   "id": "JA",
+   "golden_id": "GC-00017",
+   "name": "Ali Rahman",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Duplicate records merged",
+   "source_records": "CB-2010, CRM-310",
+   "synthetic": true
+  },
+  {
+   "id": "AS",
+   "golden_id": "GC-00018",
+   "name": "Arjun Abdullah",
+   "consent": {
+    "personalise": false,
+    "offers": false,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2011, CRM-311",
+   "synthetic": true
+  },
+  {
+   "id": "YZ",
+   "golden_id": "GC-00019",
+   "name": "Ethan Wilson",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "in_arrears, needs_extra_support",
+   "scenario": "Vulnerable customer",
+   "source_records": "CB-2012, CRM-312",
+   "synthetic": true
+  },
+  {
+   "id": "ND",
+   "golden_id": "GC-00020",
+   "name": "Leo Chen",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2013, CRM-313",
+   "synthetic": true
+  },
+  {
+   "id": "LR",
+   "golden_id": "GC-00021",
+   "name": "Priya Iyer",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Salary moved elsewhere",
+   "source_records": "CB-2014, CRM-314",
+   "synthetic": true
+  },
+  {
+   "id": "HX",
+   "golden_id": "GC-00022",
+   "name": "Hana Iyer",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": true
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Linked business",
+   "source_records": "CB-2015, CRM-315",
+   "synthetic": true
+  },
+  {
+   "id": "XZ",
+   "golden_id": "GC-00023",
+   "name": "James Saleh",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "No trigger",
+   "source_records": "CB-2016, CRM-316",
+   "synthetic": true
+  },
+  {
+   "id": "ZB",
+   "golden_id": "GC-00024",
+   "name": "Aisha Nair",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Salary moved elsewhere",
+   "source_records": "CB-2017, CRM-317",
+   "synthetic": true
+  },
+  {
+   "id": "UU",
+   "golden_id": "GC-00025",
+   "name": "Yusuf Iyer",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Linked business",
+   "source_records": "CB-2018, CRM-318",
+   "synthetic": true
+  },
+  {
+   "id": "UP",
+   "golden_id": "GC-00026",
+   "name": "Ali Menon",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": true
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Linked business",
+   "source_records": "CB-2019, CRM-319",
+   "synthetic": true
+  },
+  {
+   "id": "EB",
+   "golden_id": "GC-00027",
+   "name": "Daniel Rahman",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": true
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Linked business",
+   "source_records": "CB-2020, CRM-320",
+   "synthetic": true
+  },
+  {
+   "id": "JJ",
+   "golden_id": "GC-00028",
+   "name": "Arjun Khan",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "High card spend",
+   "source_records": "CB-2021, CRM-321",
+   "synthetic": true
+  },
+  {
+   "id": "TQ",
+   "golden_id": "GC-00029",
+   "name": "Reem Brown",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2022, CRM-322",
+   "synthetic": true
+  },
+  {
+   "id": "JT",
+   "golden_id": "GC-00030",
+   "name": "Hassan Menon",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "No trigger",
+   "source_records": "CB-2023, CRM-323",
+   "synthetic": true
+  },
+  {
+   "id": "GP",
+   "golden_id": "GC-00031",
+   "name": "Fatima Saleh",
+   "consent": {
+    "personalise": false,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2024, CRM-324",
+   "synthetic": true
+  },
+  {
+   "id": "MG",
+   "golden_id": "GC-00032",
+   "name": "Olivia Brown",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "in_arrears, needs_extra_support",
+   "scenario": "Vulnerable customer",
+   "source_records": "CB-2025, CRM-325",
+   "synthetic": true
+  },
+  {
+   "id": "TX",
+   "golden_id": "GC-00033",
+   "name": "Hana Menon",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "in_arrears, needs_extra_support",
+   "scenario": "Vulnerable customer",
+   "source_records": "CB-2026, CRM-326",
+   "synthetic": true
+  },
+  {
+   "id": "VB",
+   "golden_id": "GC-00034",
+   "name": "Mei Rahman",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "No trigger",
+   "source_records": "CB-2027, CRM-327",
+   "synthetic": true
+  },
+  {
+   "id": "LD",
+   "golden_id": "GC-00035",
+   "name": "Hassan Al Mansoori",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2028, CRM-328",
+   "synthetic": true
+  },
+  {
+   "id": "ZG",
+   "golden_id": "GC-00036",
+   "name": "Mei Garcia",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "No trigger",
+   "source_records": "CB-2029, CRM-329",
+   "synthetic": true
+  },
+  {
+   "id": "TM",
+   "golden_id": "GC-00037",
+   "name": "Olivia Garcia",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2030, CRM-330",
+   "synthetic": true
+  },
+  {
+   "id": "NH",
+   "golden_id": "GC-00038",
+   "name": "Sanjay Smith",
+   "consent": {
+    "personalise": false,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "No trigger",
+   "source_records": "CB-2031, CRM-331",
+   "synthetic": true
+  },
+  {
+   "id": "GY",
+   "golden_id": "GC-00039",
+   "name": "Zara Rahman",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Duplicate records merged",
+   "source_records": "CB-2032, CRM-332",
+   "synthetic": true
+  },
+  {
+   "id": "MA",
+   "golden_id": "GC-00040",
+   "name": "Chloe Wilson",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2033, CRM-333",
+   "synthetic": true
+  },
+  {
+   "id": "WS",
+   "golden_id": "GC-00041",
+   "name": "Leo Garcia",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Salary moved elsewhere",
+   "source_records": "CB-2034, CRM-334",
+   "synthetic": true
+  },
+  {
+   "id": "WQ",
+   "golden_id": "GC-00042",
+   "name": "Ali Garcia",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2035, CRM-335",
+   "synthetic": true
+  },
+  {
+   "id": "YQ",
+   "golden_id": "GC-00043",
+   "name": "Olivia Patel",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "High card spend",
+   "source_records": "CB-2036, CRM-336",
+   "synthetic": true
+  },
+  {
+   "id": "FP",
+   "golden_id": "GC-00044",
+   "name": "Chloe Garcia",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2037, CRM-337",
+   "synthetic": true
+  },
+  {
+   "id": "MD",
+   "golden_id": "GC-00045",
+   "name": "Layla Haddad",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "in_arrears, needs_extra_support",
+   "scenario": "Vulnerable customer",
+   "source_records": "CB-2038, CRM-338",
+   "synthetic": true
+  },
+  {
+   "id": "NY",
+   "golden_id": "GC-00046",
+   "name": "Tariq Kapoor",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2039, CRM-339",
+   "synthetic": true
+  },
+  {
+   "id": "GF",
+   "golden_id": "GC-00047",
+   "name": "Hassan Khan",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "High card spend",
+   "source_records": "CB-2040, CRM-340",
+   "synthetic": true
+  },
+  {
+   "id": "XU",
+   "golden_id": "GC-00048",
+   "name": "Karim Nair",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2041, CRM-341",
+   "synthetic": true
+  },
+  {
+   "id": "EL",
+   "golden_id": "GC-00049",
+   "name": "Hana Wilson",
+   "consent": {
+    "personalise": false,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2042, CRM-342",
+   "synthetic": true
+  },
+  {
+   "id": "TN",
+   "golden_id": "GC-00050",
+   "name": "Emma Smith",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2043, CRM-343",
+   "synthetic": true
+  },
+  {
+   "id": "AY",
+   "golden_id": "GC-00051",
+   "name": "Reem Wilson",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "High card spend",
+   "source_records": "CB-2044, CRM-344",
+   "synthetic": true
+  },
+  {
+   "id": "VG",
+   "golden_id": "GC-00052",
+   "name": "Anika Garcia",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Linked business",
+   "source_records": "CB-2045, CRM-345",
+   "synthetic": true
+  },
+  {
+   "id": "NT",
+   "golden_id": "GC-00053",
+   "name": "Hana Rahman",
+   "consent": {
+    "personalise": false,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": true
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Linked business",
+   "source_records": "CB-2046, CRM-346",
+   "synthetic": true
+  },
+  {
+   "id": "CN",
+   "golden_id": "GC-00054",
+   "name": "Emma Patel",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2047, CRM-347",
+   "synthetic": true
+  },
+  {
+   "id": "TT",
+   "golden_id": "GC-00055",
+   "name": "Chloe Brown",
+   "consent": {
+    "personalise": false,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "in_arrears, needs_extra_support",
+   "scenario": "Vulnerable customer",
+   "source_records": "CB-2048, CRM-348",
+   "synthetic": true
+  },
+  {
+   "id": "AP",
+   "golden_id": "GC-00056",
+   "name": "Rahul Abdullah",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2049, CRM-349",
+   "synthetic": true
+  },
+  {
+   "id": "QY",
+   "golden_id": "GC-00057",
+   "name": "Emma Kapoor",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2050, CRM-350",
+   "synthetic": true
+  },
+  {
+   "id": "GM",
+   "golden_id": "GC-00058",
+   "name": "Hana Khan",
+   "consent": {
+    "personalise": false,
+    "offers": false,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "No trigger",
+   "source_records": "CB-2051, CRM-351",
+   "synthetic": true
+  },
+  {
+   "id": "ME",
+   "golden_id": "GC-00059",
+   "name": "Karim Taylor",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Duplicate records merged",
+   "source_records": "CB-2052, CRM-352",
+   "synthetic": true
+  },
+  {
+   "id": "UT",
+   "golden_id": "GC-00060",
+   "name": "Lucas Smith",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "High card spend",
+   "source_records": "CB-2053, CRM-353",
+   "synthetic": true
+  },
+  {
+   "id": "RU",
+   "golden_id": "GC-00061",
+   "name": "Zara Al Mansoori",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Salary moved elsewhere",
+   "source_records": "CB-2054, CRM-354",
+   "synthetic": true
+  },
+  {
+   "id": "EM",
+   "golden_id": "GC-00062",
+   "name": "Sara Haddad",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "High card spend",
+   "source_records": "CB-2055, CRM-355",
+   "synthetic": true
+  },
+  {
+   "id": "JZ",
+   "golden_id": "GC-00063",
+   "name": "James Patel",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2056, CRM-356",
+   "synthetic": true
+  },
+  {
+   "id": "VM",
+   "golden_id": "GC-00064",
+   "name": "James Hussain",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2057, CRM-357",
+   "synthetic": true
+  },
+  {
+   "id": "ZJ",
+   "golden_id": "GC-00065",
+   "name": "Daniel Garcia",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Salary moved elsewhere",
+   "source_records": "CB-2058, CRM-358",
+   "synthetic": true
+  },
+  {
+   "id": "HM",
+   "golden_id": "GC-00066",
+   "name": "Ethan Kapoor",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2059, CRM-359",
+   "synthetic": true
+  },
+  {
+   "id": "BY",
+   "golden_id": "GC-00067",
+   "name": "James Garcia",
+   "consent": {
+    "personalise": false,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "in_arrears, needs_extra_support",
+   "scenario": "Vulnerable customer",
+   "source_records": "CB-2060, CRM-360",
+   "synthetic": true
+  },
+  {
+   "id": "KS",
+   "golden_id": "GC-00068",
+   "name": "Noor Abdullah",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2061, CRM-361",
+   "synthetic": true
+  },
+  {
+   "id": "XH",
+   "golden_id": "GC-00069",
+   "name": "Rahul Nair",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Duplicate records merged",
+   "source_records": "CB-2062, CRM-362",
+   "synthetic": true
+  },
+  {
+   "id": "VV",
+   "golden_id": "GC-00070",
+   "name": "Tariq Iyer",
+   "consent": {
+    "personalise": false,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "No trigger",
+   "source_records": "CB-2063, CRM-363",
+   "synthetic": true
+  },
+  {
+   "id": "PD",
+   "golden_id": "GC-00071",
+   "name": "Priya Qureshi",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "in_arrears, needs_extra_support",
+   "scenario": "Vulnerable customer",
+   "source_records": "CB-2064, CRM-364",
+   "synthetic": true
+  },
+  {
+   "id": "ZS",
+   "golden_id": "GC-00072",
+   "name": "Zara Taylor",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "High card spend",
+   "source_records": "CB-2065, CRM-365",
+   "synthetic": true
+  },
+  {
+   "id": "UL",
+   "golden_id": "GC-00073",
+   "name": "Hassan Qureshi",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "No trigger",
+   "source_records": "CB-2066, CRM-366",
+   "synthetic": true
+  },
+  {
+   "id": "WL",
+   "golden_id": "GC-00074",
+   "name": "Ali Nair",
+   "consent": {
+    "personalise": false,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2067, CRM-367",
+   "synthetic": true
+  },
+  {
+   "id": "XC",
+   "golden_id": "GC-00075",
+   "name": "Rahul Smith",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2068, CRM-368",
+   "synthetic": true
+  },
+  {
+   "id": "WZ",
+   "golden_id": "GC-00076",
+   "name": "Noor Saleh",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "No trigger",
+   "source_records": "CB-2069, CRM-369",
+   "synthetic": true
+  },
+  {
+   "id": "NS",
+   "golden_id": "GC-00077",
+   "name": "Ali Brown",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Duplicate records merged",
+   "source_records": "CB-2070, CRM-370",
+   "synthetic": true
+  },
+  {
+   "id": "FC",
+   "golden_id": "GC-00078",
+   "name": "Ethan Taylor",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "No trigger",
+   "source_records": "CB-2071, CRM-371",
+   "synthetic": true
+  },
+  {
+   "id": "WP",
+   "golden_id": "GC-00079",
+   "name": "Omar Khan",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": true
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Linked business",
+   "source_records": "CB-2072, CRM-372",
+   "synthetic": true
+  },
+  {
+   "id": "DE",
+   "golden_id": "GC-00080",
+   "name": "Ethan Iyer",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Salary moved elsewhere",
+   "source_records": "CB-2073, CRM-373",
+   "synthetic": true
+  },
+  {
+   "id": "JV",
+   "golden_id": "GC-00081",
+   "name": "Anika Fernandes",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Duplicate records merged",
+   "source_records": "CB-2074, CRM-374",
+   "synthetic": true
+  },
+  {
+   "id": "HZ",
+   "golden_id": "GC-00082",
+   "name": "Aisha Chen",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2075, CRM-375",
+   "synthetic": true
+  },
+  {
+   "id": "LS",
+   "golden_id": "GC-00083",
+   "name": "Mariam Khan",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "High card spend",
+   "source_records": "CB-2076, CRM-376",
+   "synthetic": true
+  },
+  {
+   "id": "TC",
+   "golden_id": "GC-00084",
+   "name": "Ravi Nair",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2077, CRM-377",
+   "synthetic": true
+  },
+  {
+   "id": "VD",
+   "golden_id": "GC-00085",
+   "name": "Ethan Abdullah",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Linked business",
+   "source_records": "CB-2078, CRM-378",
+   "synthetic": true
+  },
+  {
+   "id": "CX",
+   "golden_id": "GC-00086",
+   "name": "Ali Iyer",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "No trigger",
+   "source_records": "CB-2079, CRM-379",
+   "synthetic": true
+  },
+  {
+   "id": "DT",
+   "golden_id": "GC-00087",
+   "name": "Daniel Nair",
+   "consent": {
+    "personalise": false,
+    "offers": false,
+    "credit_contact": true,
+    "linked_business": true
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Linked business",
+   "source_records": "CB-2080, CRM-380",
+   "synthetic": true
+  },
+  {
+   "id": "TE",
+   "golden_id": "GC-00088",
+   "name": "Anika Abdullah",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2081, CRM-381",
+   "synthetic": true
+  },
+  {
+   "id": "SL",
+   "golden_id": "GC-00089",
+   "name": "Olivia Abdullah",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2082, CRM-382",
+   "synthetic": true
+  },
+  {
+   "id": "ZM",
+   "golden_id": "GC-00090",
+   "name": "Karim Abdullah",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": true
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Linked business",
+   "source_records": "CB-2083, CRM-383",
+   "synthetic": true
+  },
+  {
+   "id": "DR",
+   "golden_id": "GC-00091",
+   "name": "Chloe Chen",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Salary moved elsewhere",
+   "source_records": "CB-2084, CRM-384",
+   "synthetic": true
+  },
+  {
+   "id": "AJ",
+   "golden_id": "GC-00092",
+   "name": "Anika Qureshi",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2085, CRM-385",
+   "synthetic": true
+  },
+  {
+   "id": "RR",
+   "golden_id": "GC-00093",
+   "name": "Omar Iyer",
+   "consent": {
+    "personalise": false,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "No trigger",
+   "source_records": "CB-2086, CRM-386",
+   "synthetic": true
+  },
+  {
+   "id": "QP",
+   "golden_id": "GC-00094",
+   "name": "Reem Fernandes",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2087, CRM-387",
+   "synthetic": true
+  },
+  {
+   "id": "CE",
+   "golden_id": "GC-00095",
+   "name": "Lucas Rahman",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2088, CRM-388",
+   "synthetic": true
+  },
+  {
+   "id": "UR",
+   "golden_id": "GC-00096",
+   "name": "Lucas Haddad",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Idle cash",
+   "source_records": "CB-2089, CRM-389",
+   "synthetic": true
+  },
+  {
+   "id": "VQ",
+   "golden_id": "GC-00097",
+   "name": "Lucas Al Mansoori",
+   "consent": {
+    "personalise": true,
+    "offers": true,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2090, CRM-390",
+   "synthetic": true
+  },
+  {
+   "id": "FA",
+   "golden_id": "GC-00098",
+   "name": "Priya Fernandes",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Home purchase signals",
+   "source_records": "CB-2091, CRM-391",
+   "synthetic": true
+  },
+  {
+   "id": "YF",
+   "golden_id": "GC-00099",
+   "name": "Noor Al Mansoori",
+   "consent": {
+    "personalise": false,
+    "offers": true,
+    "credit_contact": true,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "Salary moved elsewhere",
+   "source_records": "CB-2092, CRM-392",
+   "synthetic": true
+  },
+  {
+   "id": "HN",
+   "golden_id": "GC-00100",
+   "name": "Mariam Brown",
+   "consent": {
+    "personalise": true,
+    "offers": false,
+    "credit_contact": false,
+    "linked_business": false
+   },
+   "consent_events": [
+    {
+     "flag": "personalise",
+     "value": true,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "offers",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "credit_contact",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    },
+    {
+     "flag": "linked_business",
+     "value": false,
+     "ts": "2025-03-01T09:00:00"
+    }
+   ],
+   "flags": "none",
+   "scenario": "No trigger",
+   "source_records": "CB-2093, CRM-393",
+   "synthetic": true
+  }
+ ],
+ "facts": [
+  {
+   "fact_id": "RQ-1",
+   "customer": "RQ",
+   "golden_id": "GC-00007",
+   "text": "A lump sum of £94,000 arrived on 13 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-7211",
+   "as_of_days": 21,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "RQ-2",
+   "customer": "RQ",
+   "golden_id": "GC-00007",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-4467",
+   "as_of_days": 30,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "MU-1",
+   "customer": "MU",
+   "golden_id": "GC-00008",
+   "text": "Savings grew by £38,000 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-1659",
+   "as_of_days": 49,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "MU-2",
+   "customer": "MU",
+   "golden_id": "GC-00008",
+   "text": "Paid £470 to a chartered surveyor on 14 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-1508",
+   "as_of_days": 16,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "MU-3",
+   "customer": "MU",
+   "golden_id": "GC-00008",
+   "text": "Pays rent of £2,600 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-4266",
+   "as_of_days": 54,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "DX-1",
+   "customer": "DX",
+   "golden_id": "GC-00009",
+   "text": "Monthly salary of £6,400 has been paid into another bank since 7 Oct. It was paid here for 9 years.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-2771",
+   "as_of_days": 38,
+   "consent_needed": "personalise",
+   "topic": "Retention"
+  },
+  {
+   "fact_id": "DX-2",
+   "customer": "DX",
+   "golden_id": "GC-00009",
+   "text": "Holds a current account and an easy-access saver with £47,500.",
+   "source_system": "CRM",
+   "source_ref": "CRM-1420",
+   "as_of_days": 60,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "DX-3",
+   "customer": "DX",
+   "golden_id": "GC-00009",
+   "text": "Easy-access saver pays 2.1%; the 12-month fixed saver pays 4.3%.",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-6111",
+   "as_of_days": 37,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "ZV-1",
+   "customer": "ZV",
+   "golden_id": "GC-00010",
+   "text": "Credit card spend averaged £7,900 a month over the last 3 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-7071",
+   "as_of_days": 5,
+   "consent_needed": "personalise",
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "ZV-2",
+   "customer": "ZV",
+   "golden_id": "GC-00010",
+   "text": "Has held the credit card for 12 years with no missed payments.",
+   "source_system": "Cards system",
+   "source_ref": "CAR-9289",
+   "as_of_days": 42,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "FQ-1",
+   "customer": "FQ",
+   "golden_id": "GC-00011",
+   "text": "Savings grew by £17,500 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-8136",
+   "as_of_days": 53,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "FQ-2",
+   "customer": "FQ",
+   "golden_id": "GC-00011",
+   "text": "Paid £1000 to a chartered surveyor on 12 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-5397",
+   "as_of_days": 21,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "FQ-3",
+   "customer": "FQ",
+   "golden_id": "GC-00011",
+   "text": "Pays rent of £1,450 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-5022",
+   "as_of_days": 54,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "VP-1",
+   "customer": "VP",
+   "golden_id": "GC-00012",
+   "text": "Holds a current account with us since 2013.",
+   "source_system": "CRM",
+   "source_ref": "CRM-5581",
+   "as_of_days": 57,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "MH-1",
+   "customer": "MH",
+   "golden_id": "GC-00013",
+   "text": "Missed 3 personal loan repayments in the last 3 months.",
+   "source_system": "Collections",
+   "source_ref": "COL-5820",
+   "as_of_days": 15,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "MH-2",
+   "customer": "MH",
+   "golden_id": "GC-00013",
+   "text": "Marked as needing extra support after a call on 3 Nov.",
+   "source_system": "CRM",
+   "source_ref": "CRM-7625",
+   "as_of_days": 45,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "KH-1",
+   "customer": "KH",
+   "golden_id": "GC-00014",
+   "text": "A lump sum of £55,000 arrived on 14 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-2958",
+   "as_of_days": 48,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "KH-2",
+   "customer": "KH",
+   "golden_id": "GC-00014",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-9779",
+   "as_of_days": 49,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "DD-1",
+   "customer": "DD",
+   "golden_id": "GC-00015",
+   "text": "Credit card spend averaged £2,600 a month over the last 3 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-9751",
+   "as_of_days": 9,
+   "consent_needed": "personalise",
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "DD-2",
+   "customer": "DD",
+   "golden_id": "GC-00015",
+   "text": "Has held the credit card for 10 years with no missed payments.",
+   "source_system": "Cards system",
+   "source_ref": "CAR-5494",
+   "as_of_days": 3,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "SC-1",
+   "customer": "SC",
+   "golden_id": "GC-00016",
+   "text": "Holds a current account with us since 2021.",
+   "source_system": "CRM",
+   "source_ref": "CRM-8827",
+   "as_of_days": 8,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "JA-1",
+   "customer": "JA",
+   "golden_id": "GC-00017",
+   "text": "Two customer records were merged into one on national ID.",
+   "source_system": "MDM",
+   "source_ref": "MDM-9561",
+   "as_of_days": 25,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "JA-2",
+   "customer": "JA",
+   "golden_id": "GC-00017",
+   "text": "Address updated to the most recent one on 5 Nov.",
+   "source_system": "MDM",
+   "source_ref": "MDM-8381",
+   "as_of_days": 59,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "AS-1",
+   "customer": "AS",
+   "golden_id": "GC-00018",
+   "text": "Savings grew by £21,000 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-2229",
+   "as_of_days": 11,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "AS-2",
+   "customer": "AS",
+   "golden_id": "GC-00018",
+   "text": "Paid £720 to a chartered surveyor on 2 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-1043",
+   "as_of_days": 27,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "AS-3",
+   "customer": "AS",
+   "golden_id": "GC-00018",
+   "text": "Pays rent of £1,700 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-8381",
+   "as_of_days": 45,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "YZ-1",
+   "customer": "YZ",
+   "golden_id": "GC-00019",
+   "text": "Missed 2 personal loan repayments in the last 3 months.",
+   "source_system": "Collections",
+   "source_ref": "COL-4683",
+   "as_of_days": 42,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "YZ-2",
+   "customer": "YZ",
+   "golden_id": "GC-00019",
+   "text": "Marked as needing extra support after a call on 28 Nov.",
+   "source_system": "CRM",
+   "source_ref": "CRM-3441",
+   "as_of_days": 59,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "ND-1",
+   "customer": "ND",
+   "golden_id": "GC-00020",
+   "text": "A lump sum of £66,000 arrived on 24 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-9090",
+   "as_of_days": 29,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "ND-2",
+   "customer": "ND",
+   "golden_id": "GC-00020",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-2317",
+   "as_of_days": 39,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "LR-1",
+   "customer": "LR",
+   "golden_id": "GC-00021",
+   "text": "Monthly salary of £3,350 has been paid into another bank since 8 Oct. It was paid here for 12 years.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-5557",
+   "as_of_days": 12,
+   "consent_needed": "personalise",
+   "topic": "Retention"
+  },
+  {
+   "fact_id": "LR-2",
+   "customer": "LR",
+   "golden_id": "GC-00021",
+   "text": "Holds a current account and an easy-access saver with £56,500.",
+   "source_system": "CRM",
+   "source_ref": "CRM-8141",
+   "as_of_days": 41,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "LR-3",
+   "customer": "LR",
+   "golden_id": "GC-00021",
+   "text": "Easy-access saver pays 2.1%; the 12-month fixed saver pays 4.3%.",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-9056",
+   "as_of_days": 6,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "HX-1",
+   "customer": "HX",
+   "golden_id": "GC-00022",
+   "text": "Owns a dental clinic, which banks with us.",
+   "source_system": "CRM",
+   "source_ref": "CRM-7622",
+   "as_of_days": 56,
+   "consent_needed": null,
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "HX-2",
+   "customer": "HX",
+   "golden_id": "GC-00022",
+   "text": "Business receipts varied by 30% month to month over the last quarter.",
+   "source_system": "Business ledger",
+   "source_ref": "BUS-9431",
+   "as_of_days": 53,
+   "consent_needed": "linked_business",
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "XZ-1",
+   "customer": "XZ",
+   "golden_id": "GC-00023",
+   "text": "Holds a current account with us since 2022.",
+   "source_system": "CRM",
+   "source_ref": "CRM-8941",
+   "as_of_days": 8,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "ZB-1",
+   "customer": "ZB",
+   "golden_id": "GC-00024",
+   "text": "Monthly salary of £4,750 has been paid into another bank since 18 Oct. It was paid here for 2 years.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-5479",
+   "as_of_days": 27,
+   "consent_needed": "personalise",
+   "topic": "Retention"
+  },
+  {
+   "fact_id": "ZB-2",
+   "customer": "ZB",
+   "golden_id": "GC-00024",
+   "text": "Holds a current account and an easy-access saver with £38,000.",
+   "source_system": "CRM",
+   "source_ref": "CRM-8905",
+   "as_of_days": 31,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "ZB-3",
+   "customer": "ZB",
+   "golden_id": "GC-00024",
+   "text": "Easy-access saver pays 2.1%; the 12-month fixed saver pays 4.3%.",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-4993",
+   "as_of_days": 30,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "UU-1",
+   "customer": "UU",
+   "golden_id": "GC-00025",
+   "text": "Owns a logistics firm, which banks with us.",
+   "source_system": "CRM",
+   "source_ref": "CRM-9022",
+   "as_of_days": 56,
+   "consent_needed": null,
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "UU-2",
+   "customer": "UU",
+   "golden_id": "GC-00025",
+   "text": "Business receipts varied by 25% month to month over the last quarter.",
+   "source_system": "Business ledger",
+   "source_ref": "BUS-3434",
+   "as_of_days": 29,
+   "consent_needed": "linked_business",
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "UP-1",
+   "customer": "UP",
+   "golden_id": "GC-00026",
+   "text": "Owns a small café, which banks with us.",
+   "source_system": "CRM",
+   "source_ref": "CRM-3492",
+   "as_of_days": 32,
+   "consent_needed": null,
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "UP-2",
+   "customer": "UP",
+   "golden_id": "GC-00026",
+   "text": "Business receipts varied by 45% month to month over the last quarter.",
+   "source_system": "Business ledger",
+   "source_ref": "BUS-1606",
+   "as_of_days": 9,
+   "consent_needed": "linked_business",
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "EB-1",
+   "customer": "EB",
+   "golden_id": "GC-00027",
+   "text": "Owns a dental clinic, which banks with us.",
+   "source_system": "CRM",
+   "source_ref": "CRM-2315",
+   "as_of_days": 55,
+   "consent_needed": null,
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "EB-2",
+   "customer": "EB",
+   "golden_id": "GC-00027",
+   "text": "Business receipts varied by 41% month to month over the last quarter.",
+   "source_system": "Business ledger",
+   "source_ref": "BUS-6383",
+   "as_of_days": 55,
+   "consent_needed": "linked_business",
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "JJ-1",
+   "customer": "JJ",
+   "golden_id": "GC-00028",
+   "text": "Credit card spend averaged £3,600 a month over the last 3 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-2612",
+   "as_of_days": 49,
+   "consent_needed": "personalise",
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "JJ-2",
+   "customer": "JJ",
+   "golden_id": "GC-00028",
+   "text": "Has held the credit card for 9 years with no missed payments.",
+   "source_system": "Cards system",
+   "source_ref": "CAR-2646",
+   "as_of_days": 29,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "TQ-1",
+   "customer": "TQ",
+   "golden_id": "GC-00029",
+   "text": "A lump sum of £65,000 arrived on 10 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-7267",
+   "as_of_days": 40,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "TQ-2",
+   "customer": "TQ",
+   "golden_id": "GC-00029",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-4945",
+   "as_of_days": 32,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "JT-1",
+   "customer": "JT",
+   "golden_id": "GC-00030",
+   "text": "Holds a current account with us since 2018.",
+   "source_system": "CRM",
+   "source_ref": "CRM-7951",
+   "as_of_days": 45,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "GP-1",
+   "customer": "GP",
+   "golden_id": "GC-00031",
+   "text": "A lump sum of £83,000 arrived on 4 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-1132",
+   "as_of_days": 37,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "GP-2",
+   "customer": "GP",
+   "golden_id": "GC-00031",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-1803",
+   "as_of_days": 59,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "MG-1",
+   "customer": "MG",
+   "golden_id": "GC-00032",
+   "text": "Missed 2 personal loan repayments in the last 3 months.",
+   "source_system": "Collections",
+   "source_ref": "COL-1645",
+   "as_of_days": 20,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "MG-2",
+   "customer": "MG",
+   "golden_id": "GC-00032",
+   "text": "Marked as needing extra support after a call on 8 Nov.",
+   "source_system": "CRM",
+   "source_ref": "CRM-8222",
+   "as_of_days": 3,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "TX-1",
+   "customer": "TX",
+   "golden_id": "GC-00033",
+   "text": "Missed 3 personal loan repayments in the last 3 months.",
+   "source_system": "Collections",
+   "source_ref": "COL-6549",
+   "as_of_days": 52,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "TX-2",
+   "customer": "TX",
+   "golden_id": "GC-00033",
+   "text": "Marked as needing extra support after a call on 14 Nov.",
+   "source_system": "CRM",
+   "source_ref": "CRM-2886",
+   "as_of_days": 30,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "VB-1",
+   "customer": "VB",
+   "golden_id": "GC-00034",
+   "text": "Holds a current account with us since 2018.",
+   "source_system": "CRM",
+   "source_ref": "CRM-5295",
+   "as_of_days": 38,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "LD-1",
+   "customer": "LD",
+   "golden_id": "GC-00035",
+   "text": "Savings grew by £28,500 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-7689",
+   "as_of_days": 8,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "LD-2",
+   "customer": "LD",
+   "golden_id": "GC-00035",
+   "text": "Paid £730 to a chartered surveyor on 1 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-3290",
+   "as_of_days": 3,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "LD-3",
+   "customer": "LD",
+   "golden_id": "GC-00035",
+   "text": "Pays rent of £2,950 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-1609",
+   "as_of_days": 20,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "ZG-1",
+   "customer": "ZG",
+   "golden_id": "GC-00036",
+   "text": "Holds a current account with us since 2012.",
+   "source_system": "CRM",
+   "source_ref": "CRM-1536",
+   "as_of_days": 45,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "TM-1",
+   "customer": "TM",
+   "golden_id": "GC-00037",
+   "text": "Savings grew by £30,500 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-4475",
+   "as_of_days": 42,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "TM-2",
+   "customer": "TM",
+   "golden_id": "GC-00037",
+   "text": "Paid £520 to a chartered surveyor on 22 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-1349",
+   "as_of_days": 4,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "TM-3",
+   "customer": "TM",
+   "golden_id": "GC-00037",
+   "text": "Pays rent of £2,150 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-6464",
+   "as_of_days": 16,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "NH-1",
+   "customer": "NH",
+   "golden_id": "GC-00038",
+   "text": "Holds a current account with us since 2010.",
+   "source_system": "CRM",
+   "source_ref": "CRM-9850",
+   "as_of_days": 17,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "GY-1",
+   "customer": "GY",
+   "golden_id": "GC-00039",
+   "text": "Two customer records were merged into one on national ID.",
+   "source_system": "MDM",
+   "source_ref": "MDM-2041",
+   "as_of_days": 31,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "GY-2",
+   "customer": "GY",
+   "golden_id": "GC-00039",
+   "text": "Address updated to the most recent one on 26 Nov.",
+   "source_system": "MDM",
+   "source_ref": "MDM-8344",
+   "as_of_days": 50,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "MA-1",
+   "customer": "MA",
+   "golden_id": "GC-00040",
+   "text": "Savings grew by £37,000 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-8267",
+   "as_of_days": 5,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "MA-2",
+   "customer": "MA",
+   "golden_id": "GC-00040",
+   "text": "Paid £480 to a chartered surveyor on 2 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-2323",
+   "as_of_days": 21,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "MA-3",
+   "customer": "MA",
+   "golden_id": "GC-00040",
+   "text": "Pays rent of £1,050 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-3430",
+   "as_of_days": 5,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "WS-1",
+   "customer": "WS",
+   "golden_id": "GC-00041",
+   "text": "Monthly salary of £5,200 has been paid into another bank since 20 Oct. It was paid here for 10 years.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-4743",
+   "as_of_days": 27,
+   "consent_needed": "personalise",
+   "topic": "Retention"
+  },
+  {
+   "fact_id": "WS-2",
+   "customer": "WS",
+   "golden_id": "GC-00041",
+   "text": "Holds a current account and an easy-access saver with £21,500.",
+   "source_system": "CRM",
+   "source_ref": "CRM-6553",
+   "as_of_days": 53,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "WS-3",
+   "customer": "WS",
+   "golden_id": "GC-00041",
+   "text": "Easy-access saver pays 2.1%; the 12-month fixed saver pays 4.3%.",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-8430",
+   "as_of_days": 26,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "WQ-1",
+   "customer": "WQ",
+   "golden_id": "GC-00042",
+   "text": "Savings grew by £13,500 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-6400",
+   "as_of_days": 43,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "WQ-2",
+   "customer": "WQ",
+   "golden_id": "GC-00042",
+   "text": "Paid £550 to a chartered surveyor on 5 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-3002",
+   "as_of_days": 27,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "WQ-3",
+   "customer": "WQ",
+   "golden_id": "GC-00042",
+   "text": "Pays rent of £1,150 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-6793",
+   "as_of_days": 56,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "YQ-1",
+   "customer": "YQ",
+   "golden_id": "GC-00043",
+   "text": "Credit card spend averaged £3,800 a month over the last 3 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-7022",
+   "as_of_days": 8,
+   "consent_needed": "personalise",
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "YQ-2",
+   "customer": "YQ",
+   "golden_id": "GC-00043",
+   "text": "Has held the credit card for 11 years with no missed payments.",
+   "source_system": "Cards system",
+   "source_ref": "CAR-5564",
+   "as_of_days": 37,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "FP-1",
+   "customer": "FP",
+   "golden_id": "GC-00044",
+   "text": "A lump sum of £81,000 arrived on 20 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-3972",
+   "as_of_days": 56,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "FP-2",
+   "customer": "FP",
+   "golden_id": "GC-00044",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-3347",
+   "as_of_days": 37,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "MD-1",
+   "customer": "MD",
+   "golden_id": "GC-00045",
+   "text": "Missed 3 personal loan repayments in the last 3 months.",
+   "source_system": "Collections",
+   "source_ref": "COL-2391",
+   "as_of_days": 57,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "MD-2",
+   "customer": "MD",
+   "golden_id": "GC-00045",
+   "text": "Marked as needing extra support after a call on 24 Nov.",
+   "source_system": "CRM",
+   "source_ref": "CRM-1861",
+   "as_of_days": 10,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "NY-1",
+   "customer": "NY",
+   "golden_id": "GC-00046",
+   "text": "A lump sum of £66,000 arrived on 14 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-5640",
+   "as_of_days": 44,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "NY-2",
+   "customer": "NY",
+   "golden_id": "GC-00046",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-8972",
+   "as_of_days": 34,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "GF-1",
+   "customer": "GF",
+   "golden_id": "GC-00047",
+   "text": "Credit card spend averaged £8,000 a month over the last 3 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-3116",
+   "as_of_days": 25,
+   "consent_needed": "personalise",
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "GF-2",
+   "customer": "GF",
+   "golden_id": "GC-00047",
+   "text": "Has held the credit card for 6 years with no missed payments.",
+   "source_system": "Cards system",
+   "source_ref": "CAR-9725",
+   "as_of_days": 46,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "XU-1",
+   "customer": "XU",
+   "golden_id": "GC-00048",
+   "text": "A lump sum of £12,000 arrived on 28 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-2887",
+   "as_of_days": 26,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "XU-2",
+   "customer": "XU",
+   "golden_id": "GC-00048",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-1341",
+   "as_of_days": 21,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "EL-1",
+   "customer": "EL",
+   "golden_id": "GC-00049",
+   "text": "A lump sum of £23,000 arrived on 3 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-6562",
+   "as_of_days": 15,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "EL-2",
+   "customer": "EL",
+   "golden_id": "GC-00049",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-6456",
+   "as_of_days": 50,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "TN-1",
+   "customer": "TN",
+   "golden_id": "GC-00050",
+   "text": "A lump sum of £103,000 arrived on 25 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-2234",
+   "as_of_days": 12,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "TN-2",
+   "customer": "TN",
+   "golden_id": "GC-00050",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-9095",
+   "as_of_days": 30,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "AY-1",
+   "customer": "AY",
+   "golden_id": "GC-00051",
+   "text": "Credit card spend averaged £6,300 a month over the last 3 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-5500",
+   "as_of_days": 38,
+   "consent_needed": "personalise",
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "AY-2",
+   "customer": "AY",
+   "golden_id": "GC-00051",
+   "text": "Has held the credit card for 12 years with no missed payments.",
+   "source_system": "Cards system",
+   "source_ref": "CAR-1920",
+   "as_of_days": 23,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "VG-1",
+   "customer": "VG",
+   "golden_id": "GC-00052",
+   "text": "Owns a bakery, which banks with us.",
+   "source_system": "CRM",
+   "source_ref": "CRM-8792",
+   "as_of_days": 33,
+   "consent_needed": null,
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "VG-2",
+   "customer": "VG",
+   "golden_id": "GC-00052",
+   "text": "Business receipts varied by 27% month to month over the last quarter.",
+   "source_system": "Business ledger",
+   "source_ref": "BUS-3471",
+   "as_of_days": 4,
+   "consent_needed": "linked_business",
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "NT-1",
+   "customer": "NT",
+   "golden_id": "GC-00053",
+   "text": "Owns a bakery, which banks with us.",
+   "source_system": "CRM",
+   "source_ref": "CRM-5634",
+   "as_of_days": 25,
+   "consent_needed": null,
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "NT-2",
+   "customer": "NT",
+   "golden_id": "GC-00053",
+   "text": "Business receipts varied by 64% month to month over the last quarter.",
+   "source_system": "Business ledger",
+   "source_ref": "BUS-7697",
+   "as_of_days": 50,
+   "consent_needed": "linked_business",
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "CN-1",
+   "customer": "CN",
+   "golden_id": "GC-00054",
+   "text": "Savings grew by £32,500 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-3317",
+   "as_of_days": 59,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "CN-2",
+   "customer": "CN",
+   "golden_id": "GC-00054",
+   "text": "Paid £810 to a chartered surveyor on 11 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-6731",
+   "as_of_days": 20,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "CN-3",
+   "customer": "CN",
+   "golden_id": "GC-00054",
+   "text": "Pays rent of £1,700 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-7421",
+   "as_of_days": 9,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "TT-1",
+   "customer": "TT",
+   "golden_id": "GC-00055",
+   "text": "Missed 3 personal loan repayments in the last 3 months.",
+   "source_system": "Collections",
+   "source_ref": "COL-6598",
+   "as_of_days": 50,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "TT-2",
+   "customer": "TT",
+   "golden_id": "GC-00055",
+   "text": "Marked as needing extra support after a call on 11 Nov.",
+   "source_system": "CRM",
+   "source_ref": "CRM-8967",
+   "as_of_days": 13,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "AP-1",
+   "customer": "AP",
+   "golden_id": "GC-00056",
+   "text": "A lump sum of £104,000 arrived on 17 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-3712",
+   "as_of_days": 47,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "AP-2",
+   "customer": "AP",
+   "golden_id": "GC-00056",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-8170",
+   "as_of_days": 3,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "QY-1",
+   "customer": "QY",
+   "golden_id": "GC-00057",
+   "text": "Savings grew by £23,000 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-5616",
+   "as_of_days": 50,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "QY-2",
+   "customer": "QY",
+   "golden_id": "GC-00057",
+   "text": "Paid £840 to a chartered surveyor on 25 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-7256",
+   "as_of_days": 33,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "QY-3",
+   "customer": "QY",
+   "golden_id": "GC-00057",
+   "text": "Pays rent of £2,400 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-9641",
+   "as_of_days": 27,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "GM-1",
+   "customer": "GM",
+   "golden_id": "GC-00058",
+   "text": "Holds a current account with us since 2022.",
+   "source_system": "CRM",
+   "source_ref": "CRM-9410",
+   "as_of_days": 10,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "ME-1",
+   "customer": "ME",
+   "golden_id": "GC-00059",
+   "text": "Two customer records were merged into one on national ID.",
+   "source_system": "MDM",
+   "source_ref": "MDM-6221",
+   "as_of_days": 60,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "ME-2",
+   "customer": "ME",
+   "golden_id": "GC-00059",
+   "text": "Address updated to the most recent one on 12 Nov.",
+   "source_system": "MDM",
+   "source_ref": "MDM-2623",
+   "as_of_days": 54,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "UT-1",
+   "customer": "UT",
+   "golden_id": "GC-00060",
+   "text": "Credit card spend averaged £5,700 a month over the last 3 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-3449",
+   "as_of_days": 36,
+   "consent_needed": "personalise",
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "UT-2",
+   "customer": "UT",
+   "golden_id": "GC-00060",
+   "text": "Has held the credit card for 9 years with no missed payments.",
+   "source_system": "Cards system",
+   "source_ref": "CAR-9647",
+   "as_of_days": 28,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "RU-1",
+   "customer": "RU",
+   "golden_id": "GC-00061",
+   "text": "Monthly salary of £5,450 has been paid into another bank since 21 Oct. It was paid here for 11 years.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-8032",
+   "as_of_days": 1,
+   "consent_needed": "personalise",
+   "topic": "Retention"
+  },
+  {
+   "fact_id": "RU-2",
+   "customer": "RU",
+   "golden_id": "GC-00061",
+   "text": "Holds a current account and an easy-access saver with £32,000.",
+   "source_system": "CRM",
+   "source_ref": "CRM-6780",
+   "as_of_days": 16,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "RU-3",
+   "customer": "RU",
+   "golden_id": "GC-00061",
+   "text": "Easy-access saver pays 2.1%; the 12-month fixed saver pays 4.3%.",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-7825",
+   "as_of_days": 12,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "EM-1",
+   "customer": "EM",
+   "golden_id": "GC-00062",
+   "text": "Credit card spend averaged £5,700 a month over the last 3 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-1266",
+   "as_of_days": 23,
+   "consent_needed": "personalise",
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "EM-2",
+   "customer": "EM",
+   "golden_id": "GC-00062",
+   "text": "Has held the credit card for 10 years with no missed payments.",
+   "source_system": "Cards system",
+   "source_ref": "CAR-2106",
+   "as_of_days": 23,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "JZ-1",
+   "customer": "JZ",
+   "golden_id": "GC-00063",
+   "text": "A lump sum of £55,000 arrived on 11 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-3209",
+   "as_of_days": 5,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "JZ-2",
+   "customer": "JZ",
+   "golden_id": "GC-00063",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-8498",
+   "as_of_days": 3,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "VM-1",
+   "customer": "VM",
+   "golden_id": "GC-00064",
+   "text": "A lump sum of £114,000 arrived on 10 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-1783",
+   "as_of_days": 56,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "VM-2",
+   "customer": "VM",
+   "golden_id": "GC-00064",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-6438",
+   "as_of_days": 18,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "ZJ-1",
+   "customer": "ZJ",
+   "golden_id": "GC-00065",
+   "text": "Monthly salary of £8,500 has been paid into another bank since 13 Oct. It was paid here for 7 years.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-3956",
+   "as_of_days": 35,
+   "consent_needed": "personalise",
+   "topic": "Retention"
+  },
+  {
+   "fact_id": "ZJ-2",
+   "customer": "ZJ",
+   "golden_id": "GC-00065",
+   "text": "Holds a current account and an easy-access saver with £14,500.",
+   "source_system": "CRM",
+   "source_ref": "CRM-5813",
+   "as_of_days": 21,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "ZJ-3",
+   "customer": "ZJ",
+   "golden_id": "GC-00065",
+   "text": "Easy-access saver pays 2.1%; the 12-month fixed saver pays 4.3%.",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-2680",
+   "as_of_days": 6,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "HM-1",
+   "customer": "HM",
+   "golden_id": "GC-00066",
+   "text": "Savings grew by £10,500 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-9406",
+   "as_of_days": 52,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "HM-2",
+   "customer": "HM",
+   "golden_id": "GC-00066",
+   "text": "Paid £900 to a chartered surveyor on 23 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-3621",
+   "as_of_days": 2,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "HM-3",
+   "customer": "HM",
+   "golden_id": "GC-00066",
+   "text": "Pays rent of £2,850 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-3339",
+   "as_of_days": 55,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "BY-1",
+   "customer": "BY",
+   "golden_id": "GC-00067",
+   "text": "Missed 3 personal loan repayments in the last 3 months.",
+   "source_system": "Collections",
+   "source_ref": "COL-3255",
+   "as_of_days": 34,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "BY-2",
+   "customer": "BY",
+   "golden_id": "GC-00067",
+   "text": "Marked as needing extra support after a call on 21 Nov.",
+   "source_system": "CRM",
+   "source_ref": "CRM-7012",
+   "as_of_days": 26,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "KS-1",
+   "customer": "KS",
+   "golden_id": "GC-00068",
+   "text": "A lump sum of £81,000 arrived on 16 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-9047",
+   "as_of_days": 13,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "KS-2",
+   "customer": "KS",
+   "golden_id": "GC-00068",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-3009",
+   "as_of_days": 9,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "XH-1",
+   "customer": "XH",
+   "golden_id": "GC-00069",
+   "text": "Two customer records were merged into one on national ID.",
+   "source_system": "MDM",
+   "source_ref": "MDM-6922",
+   "as_of_days": 33,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "XH-2",
+   "customer": "XH",
+   "golden_id": "GC-00069",
+   "text": "Address updated to the most recent one on 26 Nov.",
+   "source_system": "MDM",
+   "source_ref": "MDM-4673",
+   "as_of_days": 8,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "VV-1",
+   "customer": "VV",
+   "golden_id": "GC-00070",
+   "text": "Holds a current account with us since 2020.",
+   "source_system": "CRM",
+   "source_ref": "CRM-7708",
+   "as_of_days": 53,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "PD-1",
+   "customer": "PD",
+   "golden_id": "GC-00071",
+   "text": "Missed 2 personal loan repayments in the last 3 months.",
+   "source_system": "Collections",
+   "source_ref": "COL-3697",
+   "as_of_days": 11,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "PD-2",
+   "customer": "PD",
+   "golden_id": "GC-00071",
+   "text": "Marked as needing extra support after a call on 22 Nov.",
+   "source_system": "CRM",
+   "source_ref": "CRM-6286",
+   "as_of_days": 60,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "ZS-1",
+   "customer": "ZS",
+   "golden_id": "GC-00072",
+   "text": "Credit card spend averaged £4,600 a month over the last 3 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-3526",
+   "as_of_days": 11,
+   "consent_needed": "personalise",
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "ZS-2",
+   "customer": "ZS",
+   "golden_id": "GC-00072",
+   "text": "Has held the credit card for 6 years with no missed payments.",
+   "source_system": "Cards system",
+   "source_ref": "CAR-6531",
+   "as_of_days": 54,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "UL-1",
+   "customer": "UL",
+   "golden_id": "GC-00073",
+   "text": "Holds a current account with us since 2018.",
+   "source_system": "CRM",
+   "source_ref": "CRM-5949",
+   "as_of_days": 31,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "WL-1",
+   "customer": "WL",
+   "golden_id": "GC-00074",
+   "text": "A lump sum of £63,000 arrived on 2 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-6658",
+   "as_of_days": 26,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "WL-2",
+   "customer": "WL",
+   "golden_id": "GC-00074",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-3142",
+   "as_of_days": 49,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "XC-1",
+   "customer": "XC",
+   "golden_id": "GC-00075",
+   "text": "Savings grew by £11,000 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-6364",
+   "as_of_days": 60,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "XC-2",
+   "customer": "XC",
+   "golden_id": "GC-00075",
+   "text": "Paid £820 to a chartered surveyor on 15 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-6123",
+   "as_of_days": 13,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "XC-3",
+   "customer": "XC",
+   "golden_id": "GC-00075",
+   "text": "Pays rent of £2,100 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-3610",
+   "as_of_days": 32,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "WZ-1",
+   "customer": "WZ",
+   "golden_id": "GC-00076",
+   "text": "Holds a current account with us since 2012.",
+   "source_system": "CRM",
+   "source_ref": "CRM-9793",
+   "as_of_days": 1,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "NS-1",
+   "customer": "NS",
+   "golden_id": "GC-00077",
+   "text": "Two customer records were merged into one on national ID.",
+   "source_system": "MDM",
+   "source_ref": "MDM-8378",
+   "as_of_days": 49,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "NS-2",
+   "customer": "NS",
+   "golden_id": "GC-00077",
+   "text": "Address updated to the most recent one on 13 Nov.",
+   "source_system": "MDM",
+   "source_ref": "MDM-5582",
+   "as_of_days": 53,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "FC-1",
+   "customer": "FC",
+   "golden_id": "GC-00078",
+   "text": "Holds a current account with us since 2010.",
+   "source_system": "CRM",
+   "source_ref": "CRM-6456",
+   "as_of_days": 52,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "WP-1",
+   "customer": "WP",
+   "golden_id": "GC-00079",
+   "text": "Owns a tailoring shop, which banks with us.",
+   "source_system": "CRM",
+   "source_ref": "CRM-1272",
+   "as_of_days": 24,
+   "consent_needed": null,
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "WP-2",
+   "customer": "WP",
+   "golden_id": "GC-00079",
+   "text": "Business receipts varied by 57% month to month over the last quarter.",
+   "source_system": "Business ledger",
+   "source_ref": "BUS-6427",
+   "as_of_days": 44,
+   "consent_needed": "linked_business",
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "DE-1",
+   "customer": "DE",
+   "golden_id": "GC-00080",
+   "text": "Monthly salary of £8,350 has been paid into another bank since 23 Oct. It was paid here for 12 years.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-8871",
+   "as_of_days": 11,
+   "consent_needed": "personalise",
+   "topic": "Retention"
+  },
+  {
+   "fact_id": "DE-2",
+   "customer": "DE",
+   "golden_id": "GC-00080",
+   "text": "Holds a current account and an easy-access saver with £4,500.",
+   "source_system": "CRM",
+   "source_ref": "CRM-9589",
+   "as_of_days": 41,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "DE-3",
+   "customer": "DE",
+   "golden_id": "GC-00080",
+   "text": "Easy-access saver pays 2.1%; the 12-month fixed saver pays 4.3%.",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-7229",
+   "as_of_days": 10,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "JV-1",
+   "customer": "JV",
+   "golden_id": "GC-00081",
+   "text": "Two customer records were merged into one on national ID.",
+   "source_system": "MDM",
+   "source_ref": "MDM-3262",
+   "as_of_days": 34,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "JV-2",
+   "customer": "JV",
+   "golden_id": "GC-00081",
+   "text": "Address updated to the most recent one on 1 Nov.",
+   "source_system": "MDM",
+   "source_ref": "MDM-4397",
+   "as_of_days": 36,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "HZ-1",
+   "customer": "HZ",
+   "golden_id": "GC-00082",
+   "text": "Savings grew by £30,500 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-5876",
+   "as_of_days": 50,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "HZ-2",
+   "customer": "HZ",
+   "golden_id": "GC-00082",
+   "text": "Paid £780 to a chartered surveyor on 15 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-5735",
+   "as_of_days": 46,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "HZ-3",
+   "customer": "HZ",
+   "golden_id": "GC-00082",
+   "text": "Pays rent of £2,850 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-4396",
+   "as_of_days": 45,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "LS-1",
+   "customer": "LS",
+   "golden_id": "GC-00083",
+   "text": "Credit card spend averaged £6,100 a month over the last 3 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-2294",
+   "as_of_days": 23,
+   "consent_needed": "personalise",
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "LS-2",
+   "customer": "LS",
+   "golden_id": "GC-00083",
+   "text": "Has held the credit card for 6 years with no missed payments.",
+   "source_system": "Cards system",
+   "source_ref": "CAR-8247",
+   "as_of_days": 42,
+   "consent_needed": null,
+   "topic": "Credit and borrowing"
+  },
+  {
+   "fact_id": "TC-1",
+   "customer": "TC",
+   "golden_id": "GC-00084",
+   "text": "A lump sum of £23,000 arrived on 18 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-2641",
+   "as_of_days": 27,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "TC-2",
+   "customer": "TC",
+   "golden_id": "GC-00084",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-6411",
+   "as_of_days": 46,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "VD-1",
+   "customer": "VD",
+   "golden_id": "GC-00085",
+   "text": "Owns a logistics firm, which banks with us.",
+   "source_system": "CRM",
+   "source_ref": "CRM-4804",
+   "as_of_days": 35,
+   "consent_needed": null,
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "VD-2",
+   "customer": "VD",
+   "golden_id": "GC-00085",
+   "text": "Business receipts varied by 43% month to month over the last quarter.",
+   "source_system": "Business ledger",
+   "source_ref": "BUS-1611",
+   "as_of_days": 59,
+   "consent_needed": "linked_business",
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "CX-1",
+   "customer": "CX",
+   "golden_id": "GC-00086",
+   "text": "Holds a current account with us since 2015.",
+   "source_system": "CRM",
+   "source_ref": "CRM-9901",
+   "as_of_days": 34,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "DT-1",
+   "customer": "DT",
+   "golden_id": "GC-00087",
+   "text": "Owns an IT consultancy, which banks with us.",
+   "source_system": "CRM",
+   "source_ref": "CRM-7643",
+   "as_of_days": 53,
+   "consent_needed": null,
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "DT-2",
+   "customer": "DT",
+   "golden_id": "GC-00087",
+   "text": "Business receipts varied by 46% month to month over the last quarter.",
+   "source_system": "Business ledger",
+   "source_ref": "BUS-8007",
+   "as_of_days": 33,
+   "consent_needed": "linked_business",
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "TE-1",
+   "customer": "TE",
+   "golden_id": "GC-00088",
+   "text": "Savings grew by £32,500 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-6890",
+   "as_of_days": 45,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "TE-2",
+   "customer": "TE",
+   "golden_id": "GC-00088",
+   "text": "Paid £750 to a chartered surveyor on 11 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-4871",
+   "as_of_days": 4,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "TE-3",
+   "customer": "TE",
+   "golden_id": "GC-00088",
+   "text": "Pays rent of £2,300 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-2936",
+   "as_of_days": 30,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "SL-1",
+   "customer": "SL",
+   "golden_id": "GC-00089",
+   "text": "A lump sum of £25,000 arrived on 25 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-7121",
+   "as_of_days": 27,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "SL-2",
+   "customer": "SL",
+   "golden_id": "GC-00089",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-9998",
+   "as_of_days": 59,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "ZM-1",
+   "customer": "ZM",
+   "golden_id": "GC-00090",
+   "text": "Owns a small café, which banks with us.",
+   "source_system": "CRM",
+   "source_ref": "CRM-6375",
+   "as_of_days": 55,
+   "consent_needed": null,
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "ZM-2",
+   "customer": "ZM",
+   "golden_id": "GC-00090",
+   "text": "Business receipts varied by 28% month to month over the last quarter.",
+   "source_system": "Business ledger",
+   "source_ref": "BUS-9525",
+   "as_of_days": 29,
+   "consent_needed": "linked_business",
+   "topic": "Business banking"
+  },
+  {
+   "fact_id": "DR-1",
+   "customer": "DR",
+   "golden_id": "GC-00091",
+   "text": "Monthly salary of £6,050 has been paid into another bank since 15 Oct. It was paid here for 2 years.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-1356",
+   "as_of_days": 26,
+   "consent_needed": "personalise",
+   "topic": "Retention"
+  },
+  {
+   "fact_id": "DR-2",
+   "customer": "DR",
+   "golden_id": "GC-00091",
+   "text": "Holds a current account and an easy-access saver with £32,000.",
+   "source_system": "CRM",
+   "source_ref": "CRM-5169",
+   "as_of_days": 53,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "DR-3",
+   "customer": "DR",
+   "golden_id": "GC-00091",
+   "text": "Easy-access saver pays 2.1%; the 12-month fixed saver pays 4.3%.",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-1049",
+   "as_of_days": 48,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "AJ-1",
+   "customer": "AJ",
+   "golden_id": "GC-00092",
+   "text": "A lump sum of £14,000 arrived on 2 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-7184",
+   "as_of_days": 25,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "AJ-2",
+   "customer": "AJ",
+   "golden_id": "GC-00092",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-2314",
+   "as_of_days": 44,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "RR-1",
+   "customer": "RR",
+   "golden_id": "GC-00093",
+   "text": "Holds a current account with us since 2016.",
+   "source_system": "CRM",
+   "source_ref": "CRM-7214",
+   "as_of_days": 53,
+   "consent_needed": null,
+   "topic": "Service"
+  },
+  {
+   "fact_id": "QP-1",
+   "customer": "QP",
+   "golden_id": "GC-00094",
+   "text": "A lump sum of £113,000 arrived on 24 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-1797",
+   "as_of_days": 16,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "QP-2",
+   "customer": "QP",
+   "golden_id": "GC-00094",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-1724",
+   "as_of_days": 26,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "CE-1",
+   "customer": "CE",
+   "golden_id": "GC-00095",
+   "text": "Savings grew by £28,000 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-3347",
+   "as_of_days": 43,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "CE-2",
+   "customer": "CE",
+   "golden_id": "GC-00095",
+   "text": "Paid £1180 to a chartered surveyor on 17 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-9540",
+   "as_of_days": 15,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "CE-3",
+   "customer": "CE",
+   "golden_id": "GC-00095",
+   "text": "Pays rent of £2,800 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-7775",
+   "as_of_days": 20,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "UR-1",
+   "customer": "UR",
+   "golden_id": "GC-00096",
+   "text": "A lump sum of £81,000 arrived on 21 Oct and is held in the current account.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-7821",
+   "as_of_days": 27,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "UR-2",
+   "customer": "UR",
+   "golden_id": "GC-00096",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-3444",
+   "as_of_days": 20,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "VQ-1",
+   "customer": "VQ",
+   "golden_id": "GC-00097",
+   "text": "Savings grew by £11,500 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-4331",
+   "as_of_days": 22,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "VQ-2",
+   "customer": "VQ",
+   "golden_id": "GC-00097",
+   "text": "Paid £1160 to a chartered surveyor on 28 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-2295",
+   "as_of_days": 60,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "VQ-3",
+   "customer": "VQ",
+   "golden_id": "GC-00097",
+   "text": "Pays rent of £2,200 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-8369",
+   "as_of_days": 55,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "FA-1",
+   "customer": "FA",
+   "golden_id": "GC-00098",
+   "text": "Savings grew by £12,500 in the last 6 months.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-6455",
+   "as_of_days": 20,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "FA-2",
+   "customer": "FA",
+   "golden_id": "GC-00098",
+   "text": "Paid £690 to a chartered surveyor on 22 Nov.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-1251",
+   "as_of_days": 14,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "FA-3",
+   "customer": "FA",
+   "golden_id": "GC-00098",
+   "text": "Pays rent of £2,750 a month.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-4113",
+   "as_of_days": 48,
+   "consent_needed": "personalise",
+   "topic": "Home purchase"
+  },
+  {
+   "fact_id": "YF-1",
+   "customer": "YF",
+   "golden_id": "GC-00099",
+   "text": "Monthly salary of £6,650 has been paid into another bank since 23 Oct. It was paid here for 5 years.",
+   "source_system": "Transaction warehouse",
+   "source_ref": "TRA-9401",
+   "as_of_days": 57,
+   "consent_needed": "personalise",
+   "topic": "Retention"
+  },
+  {
+   "fact_id": "YF-2",
+   "customer": "YF",
+   "golden_id": "GC-00099",
+   "text": "Holds a current account and an easy-access saver with £28,000.",
+   "source_system": "CRM",
+   "source_ref": "CRM-9147",
+   "as_of_days": 30,
+   "consent_needed": null,
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "YF-3",
+   "customer": "YF",
+   "golden_id": "GC-00099",
+   "text": "Easy-access saver pays 2.1%; the 12-month fixed saver pays 4.3%.",
+   "source_system": "Product catalogue",
+   "source_ref": "PRO-2615",
+   "as_of_days": 52,
+   "consent_needed": "personalise",
+   "topic": "Savings"
+  },
+  {
+   "fact_id": "HN-1",
+   "customer": "HN",
+   "golden_id": "GC-00100",
+   "text": "Holds a current account with us since 2011.",
+   "source_system": "CRM",
+   "source_ref": "CRM-6404",
+   "as_of_days": 15,
+   "consent_needed": null,
+   "topic": "Service"
+  }
+ ],
+ "triggers": {
+  "RQ": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "RQ-1"
+  },
+  "MU": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "MU-1"
+  },
+  "DX": {
+   "priority": "High",
+   "signal": "Salary moved to another bank",
+   "need": "personalise",
+   "action": "Retention call",
+   "fact": "DX-1"
+  },
+  "ZV": {
+   "priority": "Medium",
+   "signal": "Card spend up 64% in 3 months",
+   "need": "personalise",
+   "action": "Credit review",
+   "fact": "ZV-1"
+  },
+  "FQ": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "FQ-1"
+  },
+  "MH": {
+   "priority": "High",
+   "signal": "Missed repayments; needs support",
+   "need": null,
+   "action": "Support call — no sales",
+   "fact": "MH-1"
+  },
+  "KH": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "KH-1"
+  },
+  "DD": {
+   "priority": "Medium",
+   "signal": "Card spend up 49% in 3 months",
+   "need": "personalise",
+   "action": "Credit review",
+   "fact": "DD-1"
+  },
+  "JA": {
+   "priority": "Low",
+   "signal": "Duplicate records merged",
+   "need": null,
+   "action": "Confirm details",
+   "fact": "JA-1"
+  },
+  "AS": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "AS-1"
+  },
+  "YZ": {
+   "priority": "High",
+   "signal": "Missed repayments; needs support",
+   "need": null,
+   "action": "Support call — no sales",
+   "fact": "YZ-1"
+  },
+  "ND": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "ND-1"
+  },
+  "LR": {
+   "priority": "High",
+   "signal": "Salary moved to another bank",
+   "need": "personalise",
+   "action": "Retention call",
+   "fact": "LR-1"
+  },
+  "HX": {
+   "priority": "Medium",
+   "signal": "Business receipts uneven",
+   "need": null,
+   "action": "Cash-flow chat",
+   "fact": "HX-1"
+  },
+  "ZB": {
+   "priority": "High",
+   "signal": "Salary moved to another bank",
+   "need": "personalise",
+   "action": "Retention call",
+   "fact": "ZB-1"
+  },
+  "UU": {
+   "priority": "Medium",
+   "signal": "Business receipts uneven",
+   "need": null,
+   "action": "Cash-flow chat",
+   "fact": "UU-1"
+  },
+  "UP": {
+   "priority": "Medium",
+   "signal": "Business receipts uneven",
+   "need": null,
+   "action": "Cash-flow chat",
+   "fact": "UP-1"
+  },
+  "EB": {
+   "priority": "Medium",
+   "signal": "Business receipts uneven",
+   "need": null,
+   "action": "Cash-flow chat",
+   "fact": "EB-1"
+  },
+  "JJ": {
+   "priority": "Medium",
+   "signal": "Card spend up 44% in 3 months",
+   "need": "personalise",
+   "action": "Credit review",
+   "fact": "JJ-1"
+  },
+  "TQ": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "TQ-1"
+  },
+  "GP": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "GP-1"
+  },
+  "MG": {
+   "priority": "High",
+   "signal": "Missed repayments; needs support",
+   "need": null,
+   "action": "Support call — no sales",
+   "fact": "MG-1"
+  },
+  "TX": {
+   "priority": "High",
+   "signal": "Missed repayments; needs support",
+   "need": null,
+   "action": "Support call — no sales",
+   "fact": "TX-1"
+  },
+  "LD": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "LD-1"
+  },
+  "TM": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "TM-1"
+  },
+  "GY": {
+   "priority": "Low",
+   "signal": "Duplicate records merged",
+   "need": null,
+   "action": "Confirm details",
+   "fact": "GY-1"
+  },
+  "MA": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "MA-1"
+  },
+  "WS": {
+   "priority": "High",
+   "signal": "Salary moved to another bank",
+   "need": "personalise",
+   "action": "Retention call",
+   "fact": "WS-1"
+  },
+  "WQ": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "WQ-1"
+  },
+  "YQ": {
+   "priority": "Medium",
+   "signal": "Card spend up 44% in 3 months",
+   "need": "personalise",
+   "action": "Credit review",
+   "fact": "YQ-1"
+  },
+  "FP": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "FP-1"
+  },
+  "MD": {
+   "priority": "High",
+   "signal": "Missed repayments; needs support",
+   "need": null,
+   "action": "Support call — no sales",
+   "fact": "MD-1"
+  },
+  "NY": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "NY-1"
+  },
+  "GF": {
+   "priority": "Medium",
+   "signal": "Card spend up 61% in 3 months",
+   "need": "personalise",
+   "action": "Credit review",
+   "fact": "GF-1"
+  },
+  "XU": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "XU-1"
+  },
+  "EL": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "EL-1"
+  },
+  "TN": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "TN-1"
+  },
+  "AY": {
+   "priority": "Medium",
+   "signal": "Card spend up 70% in 3 months",
+   "need": "personalise",
+   "action": "Credit review",
+   "fact": "AY-1"
+  },
+  "VG": {
+   "priority": "Medium",
+   "signal": "Business receipts uneven",
+   "need": null,
+   "action": "Cash-flow chat",
+   "fact": "VG-1"
+  },
+  "NT": {
+   "priority": "Medium",
+   "signal": "Business receipts uneven",
+   "need": null,
+   "action": "Cash-flow chat",
+   "fact": "NT-1"
+  },
+  "CN": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "CN-1"
+  },
+  "TT": {
+   "priority": "High",
+   "signal": "Missed repayments; needs support",
+   "need": null,
+   "action": "Support call — no sales",
+   "fact": "TT-1"
+  },
+  "AP": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "AP-1"
+  },
+  "QY": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "QY-1"
+  },
+  "ME": {
+   "priority": "Low",
+   "signal": "Duplicate records merged",
+   "need": null,
+   "action": "Confirm details",
+   "fact": "ME-1"
+  },
+  "UT": {
+   "priority": "Medium",
+   "signal": "Card spend up 31% in 3 months",
+   "need": "personalise",
+   "action": "Credit review",
+   "fact": "UT-1"
+  },
+  "RU": {
+   "priority": "High",
+   "signal": "Salary moved to another bank",
+   "need": "personalise",
+   "action": "Retention call",
+   "fact": "RU-1"
+  },
+  "EM": {
+   "priority": "Medium",
+   "signal": "Card spend up 53% in 3 months",
+   "need": "personalise",
+   "action": "Credit review",
+   "fact": "EM-1"
+  },
+  "JZ": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "JZ-1"
+  },
+  "VM": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "VM-1"
+  },
+  "ZJ": {
+   "priority": "High",
+   "signal": "Salary moved to another bank",
+   "need": "personalise",
+   "action": "Retention call",
+   "fact": "ZJ-1"
+  },
+  "HM": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "HM-1"
+  },
+  "BY": {
+   "priority": "High",
+   "signal": "Missed repayments; needs support",
+   "need": null,
+   "action": "Support call — no sales",
+   "fact": "BY-1"
+  },
+  "KS": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "KS-1"
+  },
+  "XH": {
+   "priority": "Low",
+   "signal": "Duplicate records merged",
+   "need": null,
+   "action": "Confirm details",
+   "fact": "XH-1"
+  },
+  "PD": {
+   "priority": "High",
+   "signal": "Missed repayments; needs support",
+   "need": null,
+   "action": "Support call — no sales",
+   "fact": "PD-1"
+  },
+  "ZS": {
+   "priority": "Medium",
+   "signal": "Card spend up 62% in 3 months",
+   "need": "personalise",
+   "action": "Credit review",
+   "fact": "ZS-1"
+  },
+  "WL": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "WL-1"
+  },
+  "XC": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "XC-1"
+  },
+  "NS": {
+   "priority": "Low",
+   "signal": "Duplicate records merged",
+   "need": null,
+   "action": "Confirm details",
+   "fact": "NS-1"
+  },
+  "WP": {
+   "priority": "Medium",
+   "signal": "Business receipts uneven",
+   "need": null,
+   "action": "Cash-flow chat",
+   "fact": "WP-1"
+  },
+  "DE": {
+   "priority": "High",
+   "signal": "Salary moved to another bank",
+   "need": "personalise",
+   "action": "Retention call",
+   "fact": "DE-1"
+  },
+  "JV": {
+   "priority": "Low",
+   "signal": "Duplicate records merged",
+   "need": null,
+   "action": "Confirm details",
+   "fact": "JV-1"
+  },
+  "HZ": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "HZ-1"
+  },
+  "LS": {
+   "priority": "Medium",
+   "signal": "Card spend up 32% in 3 months",
+   "need": "personalise",
+   "action": "Credit review",
+   "fact": "LS-1"
+  },
+  "TC": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "TC-1"
+  },
+  "VD": {
+   "priority": "Medium",
+   "signal": "Business receipts uneven",
+   "need": null,
+   "action": "Cash-flow chat",
+   "fact": "VD-1"
+  },
+  "DT": {
+   "priority": "Medium",
+   "signal": "Business receipts uneven",
+   "need": null,
+   "action": "Cash-flow chat",
+   "fact": "DT-1"
+  },
+  "TE": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "TE-1"
+  },
+  "SL": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "SL-1"
+  },
+  "ZM": {
+   "priority": "Medium",
+   "signal": "Business receipts uneven",
+   "need": null,
+   "action": "Cash-flow chat",
+   "fact": "ZM-1"
+  },
+  "DR": {
+   "priority": "High",
+   "signal": "Salary moved to another bank",
+   "need": "personalise",
+   "action": "Retention call",
+   "fact": "DR-1"
+  },
+  "AJ": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "AJ-1"
+  },
+  "QP": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "QP-1"
+  },
+  "CE": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "CE-1"
+  },
+  "UR": {
+   "priority": "Medium",
+   "signal": "Large balance earning 0.1%",
+   "need": "personalise",
+   "action": "Savings chat",
+   "fact": "UR-1"
+  },
+  "VQ": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "VQ-1"
+  },
+  "FA": {
+   "priority": "Medium",
+   "signal": "Savings grew; surveyor paid",
+   "need": "personalise",
+   "action": "Home-purchase chat",
+   "fact": "FA-1"
+  },
+  "YF": {
+   "priority": "High",
+   "signal": "Salary moved to another bank",
+   "need": "personalise",
+   "action": "Retention call",
+   "fact": "YF-1"
+  }
+ }
+}

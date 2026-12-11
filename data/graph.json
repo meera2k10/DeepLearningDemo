@@ -1,0 +1,1050 @@
+{
+ "nodes": [
+  {
+   "id": "topic:Retention",
+   "kind": "Topic",
+   "label": "Retention",
+   "promotional": true
+  },
+  {
+   "id": "topic:Savings",
+   "kind": "Topic",
+   "label": "Savings",
+   "promotional": true
+  },
+  {
+   "id": "topic:Home purchase",
+   "kind": "Topic",
+   "label": "Home purchase",
+   "promotional": true
+  },
+  {
+   "id": "topic:Needs discovery",
+   "kind": "Topic",
+   "label": "Needs discovery",
+   "promotional": false
+  },
+  {
+   "id": "topic:Business banking",
+   "kind": "Topic",
+   "label": "Business banking",
+   "promotional": true
+  },
+  {
+   "id": "topic:Credit and borrowing",
+   "kind": "Topic",
+   "label": "Credit and borrowing",
+   "promotional": true
+  },
+  {
+   "id": "GC-00001",
+   "kind": "Customer",
+   "label": "Priya Nair (PN)",
+   "prefix": "PN",
+   "flags": [
+    "none"
+   ]
+  },
+  {
+   "id": "CB-1001",
+   "kind": "SourceRecord",
+   "label": "CB-1001",
+   "system": "core_banking"
+  },
+  {
+   "id": "CRM-77",
+   "kind": "SourceRecord",
+   "label": "CRM-77",
+   "system": "crm"
+  },
+  {
+   "id": "consent:GC-00001:personalise",
+   "kind": "Consent",
+   "label": "personalise",
+   "value": true
+  },
+  {
+   "id": "consent:GC-00001:offers",
+   "kind": "Consent",
+   "label": "offers",
+   "value": true
+  },
+  {
+   "id": "consent:GC-00001:credit_contact",
+   "kind": "Consent",
+   "label": "credit_contact",
+   "value": true
+  },
+  {
+   "id": "consent:GC-00001:linked_business",
+   "kind": "Consent",
+   "label": "linked_business",
+   "value": false
+  },
+  {
+   "id": "GC-00002",
+   "kind": "Customer",
+   "label": "Daniel Okafor (DO)",
+   "prefix": "DO",
+   "flags": [
+    "none"
+   ]
+  },
+  {
+   "id": "CB-1002",
+   "kind": "SourceRecord",
+   "label": "CB-1002",
+   "system": "core_banking"
+  },
+  {
+   "id": "CRM-78",
+   "kind": "SourceRecord",
+   "label": "CRM-78",
+   "system": "crm"
+  },
+  {
+   "id": "consent:GC-00002:personalise",
+   "kind": "Consent",
+   "label": "personalise",
+   "value": true
+  },
+  {
+   "id": "consent:GC-00002:offers",
+   "kind": "Consent",
+   "label": "offers",
+   "value": true
+  },
+  {
+   "id": "consent:GC-00002:credit_contact",
+   "kind": "Consent",
+   "label": "credit_contact",
+   "value": true
+  },
+  {
+   "id": "consent:GC-00002:linked_business",
+   "kind": "Consent",
+   "label": "linked_business",
+   "value": false
+  },
+  {
+   "id": "GC-00003",
+   "kind": "Customer",
+   "label": "Elena Rossi (ER)",
+   "prefix": "ER",
+   "flags": [
+    "none"
+   ]
+  },
+  {
+   "id": "CB-1003",
+   "kind": "SourceRecord",
+   "label": "CB-1003",
+   "system": "core_banking"
+  },
+  {
+   "id": "CRM-79",
+   "kind": "SourceRecord",
+   "label": "CRM-79",
+   "system": "crm"
+  },
+  {
+   "id": "consent:GC-00003:personalise",
+   "kind": "Consent",
+   "label": "personalise",
+   "value": false
+  },
+  {
+   "id": "consent:GC-00003:offers",
+   "kind": "Consent",
+   "label": "offers",
+   "value": false
+  },
+  {
+   "id": "consent:GC-00003:credit_contact",
+   "kind": "Consent",
+   "label": "credit_contact",
+   "value": true
+  },
+  {
+   "id": "consent:GC-00003:linked_business",
+   "kind": "Consent",
+   "label": "linked_business",
+   "value": false
+  },
+  {
+   "id": "GC-00004",
+   "kind": "Customer",
+   "label": "Tom Brennan (TB)",
+   "prefix": "TB",
+   "flags": [
+    "none"
+   ]
+  },
+  {
+   "id": "CB-1004",
+   "kind": "SourceRecord",
+   "label": "CB-1004",
+   "system": "core_banking"
+  },
+  {
+   "id": "CRM-80",
+   "kind": "SourceRecord",
+   "label": "CRM-80",
+   "system": "crm"
+  },
+  {
+   "id": "consent:GC-00004:personalise",
+   "kind": "Consent",
+   "label": "personalise",
+   "value": true
+  },
+  {
+   "id": "consent:GC-00004:offers",
+   "kind": "Consent",
+   "label": "offers",
+   "value": true
+  },
+  {
+   "id": "consent:GC-00004:credit_contact",
+   "kind": "Consent",
+   "label": "credit_contact",
+   "value": true
+  },
+  {
+   "id": "consent:GC-00004:linked_business",
+   "kind": "Consent",
+   "label": "linked_business",
+   "value": true
+  },
+  {
+   "id": "GC-00005",
+   "kind": "Customer",
+   "label": "Aisha Karim (AK)",
+   "prefix": "AK",
+   "flags": [
+    "in_arrears",
+    "needs_extra_support"
+   ]
+  },
+  {
+   "id": "CB-1005",
+   "kind": "SourceRecord",
+   "label": "CB-1005",
+   "system": "core_banking"
+  },
+  {
+   "id": "CRM-81",
+   "kind": "SourceRecord",
+   "label": "CRM-81",
+   "system": "crm"
+  },
+  {
+   "id": "consent:GC-00005:personalise",
+   "kind": "Consent",
+   "label": "personalise",
+   "value": true
+  },
+  {
+   "id": "consent:GC-00005:offers",
+   "kind": "Consent",
+   "label": "offers",
+   "value": true
+  },
+  {
+   "id": "consent:GC-00005:credit_contact",
+   "kind": "Consent",
+   "label": "credit_contact",
+   "value": true
+  },
+  {
+   "id": "consent:GC-00005:linked_business",
+   "kind": "Consent",
+   "label": "linked_business",
+   "value": false
+  },
+  {
+   "id": "GC-00006",
+   "kind": "Customer",
+   "label": "Omar Haddad (OH)",
+   "prefix": "OH",
+   "flags": [
+    "none"
+   ]
+  },
+  {
+   "id": "CB-1006",
+   "kind": "SourceRecord",
+   "label": "CB-1006",
+   "system": "core_banking"
+  },
+  {
+   "id": "CB-1906",
+   "kind": "SourceRecord",
+   "label": "CB-1906",
+   "system": "core_banking"
+  },
+  {
+   "id": "CRM-82",
+   "kind": "SourceRecord",
+   "label": "CRM-82",
+   "system": "crm"
+  },
+  {
+   "id": "consent:GC-00006:personalise",
+   "kind": "Consent",
+   "label": "personalise",
+   "value": true
+  },
+  {
+   "id": "consent:GC-00006:offers",
+   "kind": "Consent",
+   "label": "offers",
+   "value": false
+  },
+  {
+   "id": "consent:GC-00006:credit_contact",
+   "kind": "Consent",
+   "label": "credit_contact",
+   "value": false
+  },
+  {
+   "id": "consent:GC-00006:linked_business",
+   "kind": "Consent",
+   "label": "linked_business",
+   "value": false
+  },
+  {
+   "id": "ACC-PN-CA",
+   "kind": "Account",
+   "label": "Current account"
+  },
+  {
+   "id": "ACC-PN-SV",
+   "kind": "Account",
+   "label": "Easy-access saver"
+  },
+  {
+   "id": "ACC-PN-CC",
+   "kind": "Account",
+   "label": "Credit card"
+  },
+  {
+   "id": "ACC-DO-CA",
+   "kind": "Account",
+   "label": "Current account"
+  },
+  {
+   "id": "ACC-DO-RS",
+   "kind": "Account",
+   "label": "Regular saver"
+  },
+  {
+   "id": "ACC-ER-CA",
+   "kind": "Account",
+   "label": "Current account"
+  },
+  {
+   "id": "ACC-ER-CC",
+   "kind": "Account",
+   "label": "Credit card"
+  },
+  {
+   "id": "ACC-ER-PL",
+   "kind": "Account",
+   "label": "Personal loan"
+  },
+  {
+   "id": "ACC-TB-CA",
+   "kind": "Account",
+   "label": "Current account"
+  },
+  {
+   "id": "ACC-BIZ-01",
+   "kind": "Account",
+   "label": "Business current account"
+  },
+  {
+   "id": "BIZ-01",
+   "kind": "Business",
+   "label": "Brennan Trading LLC"
+  },
+  {
+   "id": "ACC-AK-CA",
+   "kind": "Account",
+   "label": "Current account"
+  },
+  {
+   "id": "ACC-AK-PL",
+   "kind": "Account",
+   "label": "Personal loan"
+  },
+  {
+   "id": "ACC-OH-CA",
+   "kind": "Account",
+   "label": "Current account"
+  },
+  {
+   "id": "PN-1",
+   "kind": "Fact",
+   "label": "PN-1",
+   "text": "Monthly salary of £3,850 has been paid into another bank since 28 Oct. It was paid here for 4 years.",
+   "source": "Transaction warehouse",
+   "ref": "SAL-2210",
+   "as_of_days": 3
+  },
+  {
+   "id": "PN-2",
+   "kind": "Fact",
+   "label": "PN-2",
+   "text": "Holds a current account, an easy-access saver (£12,400) and a credit card. Customer for 5 years.",
+   "source": "CRM",
+   "ref": "Product holdings",
+   "as_of_days": 60
+  },
+  {
+   "id": "PN-3",
+   "kind": "Fact",
+   "label": "PN-3",
+   "text": "Easy-access saver pays 2.1%. The bank's 12-month fixed saver pays 4.3%.",
+   "source": "Transaction warehouse",
+   "ref": "SAV-0914",
+   "as_of_days": 7
+  },
+  {
+   "id": "PN-4",
+   "kind": "Fact",
+   "label": "PN-4",
+   "text": "Last contact: a marketing email 12 days ago, not opened. 1 contact in the last 30 days.",
+   "source": "CRM",
+   "ref": "Contact history",
+   "as_of_days": 12
+  },
+  {
+   "id": "DO-1",
+   "kind": "Fact",
+   "label": "DO-1",
+   "text": "Savings grew from £9,200 to £31,500 over 8 months through monthly transfers.",
+   "source": "Transaction warehouse",
+   "ref": "SAV-5531",
+   "as_of_days": 10
+  },
+  {
+   "id": "DO-2",
+   "kind": "Fact",
+   "label": "DO-2",
+   "text": "Payment of £420 to a property surveyor on 2 Nov.",
+   "source": "Transaction warehouse",
+   "ref": "PAY-7720",
+   "as_of_days": 21
+  },
+  {
+   "id": "DO-3",
+   "kind": "Fact",
+   "label": "DO-3",
+   "text": "Rent of £1,450 a month paid to the same landlord for 3 years.",
+   "source": "Transaction warehouse",
+   "ref": "DD-1180",
+   "as_of_days": 5
+  },
+  {
+   "id": "DO-4",
+   "kind": "Fact",
+   "label": "DO-4",
+   "text": "Current account in good standing: no arrears or overdraft use in 24 months.",
+   "source": "Core banking",
+   "ref": "Account standing",
+   "as_of_days": 1
+  },
+  {
+   "id": "DO-5",
+   "kind": "Fact",
+   "label": "DO-5",
+   "text": "Customer for 6 years. Holds a current account and a regular saver.",
+   "source": "CRM",
+   "ref": "Product holdings",
+   "as_of_days": 90
+  },
+  {
+   "id": "ER-1",
+   "kind": "Fact",
+   "label": "ER-1",
+   "text": "A lump sum of £25,000 arrived on 15 Oct and is held in the current account.",
+   "source": "Transaction warehouse",
+   "ref": "CR-4402",
+   "as_of_days": 39
+  },
+  {
+   "id": "ER-2",
+   "kind": "Fact",
+   "label": "ER-2",
+   "text": "Current account balance £48,200, earning 0.1% interest.",
+   "source": "Transaction warehouse",
+   "ref": "BAL-0031",
+   "as_of_days": 1
+  },
+  {
+   "id": "ER-3",
+   "kind": "Fact",
+   "label": "ER-3",
+   "text": "Holds a current account, a credit card and a personal loan with £6,000 remaining.",
+   "source": "CRM",
+   "ref": "Product holdings",
+   "as_of_days": 30
+  },
+  {
+   "id": "ER-4",
+   "kind": "Fact",
+   "label": "ER-4",
+   "text": "Current account interest rate is 0.1% (variable).",
+   "source": "Product catalogue",
+   "ref": "Product terms",
+   "as_of_days": 1
+  },
+  {
+   "id": "TB-1",
+   "kind": "Fact",
+   "label": "TB-1",
+   "text": "Holds a personal current account and is listed as owner of a linked small business.",
+   "source": "Relationship graph",
+   "ref": "BIZ-01",
+   "as_of_days": 30
+  },
+  {
+   "id": "TB-2",
+   "kind": "Fact",
+   "label": "TB-2",
+   "text": "Business receipts into the linked business account were uneven over the last 3 months.",
+   "source": "Relationship graph",
+   "ref": "ACC-BIZ-01",
+   "as_of_days": 7
+  },
+  {
+   "id": "AK-1",
+   "kind": "Fact",
+   "label": "AK-1",
+   "text": "Two missed loan repayments in the last 60 days.",
+   "source": "Collections",
+   "ref": "Arrears flag",
+   "as_of_days": 2
+  },
+  {
+   "id": "AK-2",
+   "kind": "Fact",
+   "label": "AK-2",
+   "text": "Customer flagged as needing extra support.",
+   "source": "Vulnerability register",
+   "ref": "Support flag",
+   "as_of_days": 5
+  },
+  {
+   "id": "OH-1",
+   "kind": "Fact",
+   "label": "OH-1",
+   "text": "Two core-banking records matched on national ID and merged into one golden record.",
+   "source": "MDM hub",
+   "ref": "Match log",
+   "as_of_days": 1
+  },
+  {
+   "id": "OH-2",
+   "kind": "Fact",
+   "label": "OH-2",
+   "text": "Current address taken from the newer record (most recent source wins).",
+   "source": "MDM hub",
+   "ref": "Survivorship rule",
+   "as_of_days": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "GC-00001",
+   "to": "CB-1001",
+   "rel": "HAS_RECORD"
+  },
+  {
+   "from": "GC-00001",
+   "to": "CRM-77",
+   "rel": "HAS_RECORD"
+  },
+  {
+   "from": "GC-00001",
+   "to": "consent:GC-00001:personalise",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00001",
+   "to": "consent:GC-00001:offers",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00001",
+   "to": "consent:GC-00001:credit_contact",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00001",
+   "to": "consent:GC-00001:linked_business",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00001",
+   "to": "ACC-PN-CA",
+   "rel": "OWNS"
+  },
+  {
+   "from": "GC-00001",
+   "to": "ACC-PN-SV",
+   "rel": "OWNS"
+  },
+  {
+   "from": "GC-00001",
+   "to": "ACC-PN-CC",
+   "rel": "OWNS"
+  },
+  {
+   "from": "GC-00001",
+   "to": "PN-1",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00001",
+   "to": "PN-2",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00001",
+   "to": "PN-3",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00001",
+   "to": "PN-4",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00002",
+   "to": "CB-1002",
+   "rel": "HAS_RECORD"
+  },
+  {
+   "from": "GC-00002",
+   "to": "CRM-78",
+   "rel": "HAS_RECORD"
+  },
+  {
+   "from": "GC-00002",
+   "to": "consent:GC-00002:personalise",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00002",
+   "to": "consent:GC-00002:offers",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00002",
+   "to": "consent:GC-00002:credit_contact",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00002",
+   "to": "consent:GC-00002:linked_business",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00002",
+   "to": "ACC-DO-CA",
+   "rel": "OWNS"
+  },
+  {
+   "from": "GC-00002",
+   "to": "ACC-DO-RS",
+   "rel": "OWNS"
+  },
+  {
+   "from": "GC-00002",
+   "to": "DO-1",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00002",
+   "to": "DO-2",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00002",
+   "to": "DO-3",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00002",
+   "to": "DO-4",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00002",
+   "to": "DO-5",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00003",
+   "to": "CB-1003",
+   "rel": "HAS_RECORD"
+  },
+  {
+   "from": "GC-00003",
+   "to": "CRM-79",
+   "rel": "HAS_RECORD"
+  },
+  {
+   "from": "GC-00003",
+   "to": "consent:GC-00003:personalise",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00003",
+   "to": "consent:GC-00003:offers",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00003",
+   "to": "consent:GC-00003:credit_contact",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00003",
+   "to": "consent:GC-00003:linked_business",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00003",
+   "to": "ACC-ER-CA",
+   "rel": "OWNS"
+  },
+  {
+   "from": "GC-00003",
+   "to": "ACC-ER-CC",
+   "rel": "OWNS"
+  },
+  {
+   "from": "GC-00003",
+   "to": "ACC-ER-PL",
+   "rel": "OWNS"
+  },
+  {
+   "from": "GC-00003",
+   "to": "ER-1",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00003",
+   "to": "ER-2",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00003",
+   "to": "ER-3",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00003",
+   "to": "ER-4",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00004",
+   "to": "CB-1004",
+   "rel": "HAS_RECORD"
+  },
+  {
+   "from": "GC-00004",
+   "to": "CRM-80",
+   "rel": "HAS_RECORD"
+  },
+  {
+   "from": "GC-00004",
+   "to": "consent:GC-00004:personalise",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00004",
+   "to": "consent:GC-00004:offers",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00004",
+   "to": "consent:GC-00004:credit_contact",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00004",
+   "to": "consent:GC-00004:linked_business",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00004",
+   "to": "ACC-TB-CA",
+   "rel": "OWNS"
+  },
+  {
+   "from": "GC-00004",
+   "to": "BIZ-01",
+   "rel": "OWNS_BUSINESS"
+  },
+  {
+   "from": "GC-00004",
+   "to": "TB-1",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00004",
+   "to": "TB-2",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00005",
+   "to": "CB-1005",
+   "rel": "HAS_RECORD"
+  },
+  {
+   "from": "GC-00005",
+   "to": "CRM-81",
+   "rel": "HAS_RECORD"
+  },
+  {
+   "from": "GC-00005",
+   "to": "consent:GC-00005:personalise",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00005",
+   "to": "consent:GC-00005:offers",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00005",
+   "to": "consent:GC-00005:credit_contact",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00005",
+   "to": "consent:GC-00005:linked_business",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00005",
+   "to": "ACC-AK-CA",
+   "rel": "OWNS"
+  },
+  {
+   "from": "GC-00005",
+   "to": "ACC-AK-PL",
+   "rel": "OWNS"
+  },
+  {
+   "from": "GC-00005",
+   "to": "AK-1",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00005",
+   "to": "AK-2",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00006",
+   "to": "CB-1006",
+   "rel": "HAS_RECORD"
+  },
+  {
+   "from": "GC-00006",
+   "to": "CB-1906",
+   "rel": "HAS_RECORD"
+  },
+  {
+   "from": "GC-00006",
+   "to": "CRM-82",
+   "rel": "HAS_RECORD"
+  },
+  {
+   "from": "GC-00006",
+   "to": "consent:GC-00006:personalise",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00006",
+   "to": "consent:GC-00006:offers",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00006",
+   "to": "consent:GC-00006:credit_contact",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00006",
+   "to": "consent:GC-00006:linked_business",
+   "rel": "HAS_CONSENT"
+  },
+  {
+   "from": "GC-00006",
+   "to": "ACC-OH-CA",
+   "rel": "OWNS"
+  },
+  {
+   "from": "GC-00006",
+   "to": "OH-1",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "GC-00006",
+   "to": "OH-2",
+   "rel": "HAS_FACT"
+  },
+  {
+   "from": "BIZ-01",
+   "to": "ACC-BIZ-01",
+   "rel": "OWNS"
+  },
+  {
+   "from": "PN-1",
+   "to": "topic:Retention",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "PN-1",
+   "to": "consent:GC-00001:personalise",
+   "rel": "GATED_BY"
+  },
+  {
+   "from": "PN-2",
+   "to": "topic:Savings",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "PN-3",
+   "to": "topic:Savings",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "PN-3",
+   "to": "consent:GC-00001:personalise",
+   "rel": "GATED_BY"
+  },
+  {
+   "from": "PN-4",
+   "to": "topic:Needs discovery",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "DO-1",
+   "to": "topic:Home purchase",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "DO-1",
+   "to": "consent:GC-00002:personalise",
+   "rel": "GATED_BY"
+  },
+  {
+   "from": "DO-2",
+   "to": "topic:Home purchase",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "DO-2",
+   "to": "consent:GC-00002:personalise",
+   "rel": "GATED_BY"
+  },
+  {
+   "from": "DO-3",
+   "to": "topic:Home purchase",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "DO-3",
+   "to": "consent:GC-00002:personalise",
+   "rel": "GATED_BY"
+  },
+  {
+   "from": "DO-4",
+   "to": "topic:Needs discovery",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "DO-5",
+   "to": "topic:Savings",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "ER-1",
+   "to": "topic:Savings",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "ER-1",
+   "to": "consent:GC-00003:personalise",
+   "rel": "GATED_BY"
+  },
+  {
+   "from": "ER-2",
+   "to": "topic:Savings",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "ER-2",
+   "to": "consent:GC-00003:personalise",
+   "rel": "GATED_BY"
+  },
+  {
+   "from": "ER-3",
+   "to": "topic:Needs discovery",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "ER-4",
+   "to": "topic:Needs discovery",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "TB-1",
+   "to": "topic:Business banking",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "TB-1",
+   "to": "consent:GC-00004:linked_business",
+   "rel": "GATED_BY"
+  },
+  {
+   "from": "TB-2",
+   "to": "topic:Business banking",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "TB-2",
+   "to": "consent:GC-00004:linked_business",
+   "rel": "GATED_BY"
+  },
+  {
+   "from": "AK-1",
+   "to": "topic:Needs discovery",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "AK-2",
+   "to": "topic:Needs discovery",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "OH-1",
+   "to": "topic:Needs discovery",
+   "rel": "ABOUT"
+  },
+  {
+   "from": "OH-2",
+   "to": "topic:Needs discovery",
+   "rel": "ABOUT"
+  }
+ ]
+}

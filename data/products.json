@@ -1,0 +1,18 @@
+[
+  {"id": "P1", "name": "12-month fixed saver", "topic": "Savings", "promotional": true, "needs": "offers",
+   "terms": "Fixed rate for 12 months; no withdrawals before maturity; minimum deposit £1,000. Rate is taken from current product terms, never promised."},
+  {"id": "P2", "name": "Easy-access saver review", "topic": "Savings", "promotional": true, "needs": "offers",
+   "terms": "Review whether the customer's savings are in the right account; no commitment."},
+  {"id": "P3", "name": "Mortgage appointment with a lending specialist", "topic": "Home purchase", "promotional": true, "needs": "offers",
+   "terms": "Introductory appointment only; not a mortgage offer or an approval."},
+  {"id": "P4", "name": "Business cash-flow review", "topic": "Business banking", "promotional": false, "needs": "linked_business",
+   "terms": "Review of seasonal receipts and payment timing with a business specialist."},
+  {"id": "P5", "name": "Credit card limit review", "topic": "Credit and borrowing", "promotional": true, "needs": "credit_contact",
+   "terms": "Review only, subject to affordability checks; never offered to customers in difficulty."},
+  {"id": "P6", "name": "Payment support plan", "topic": "Support", "promotional": false, "needs": null,
+   "terms": "Referral to the support team to agree an affordable repayment plan. Offered only when the customer is in difficulty."},
+  {"id": "P7", "name": "Salary switch-back conversation", "topic": "Retention", "promotional": true, "needs": "offers",
+   "terms": "Understand why the salary moved; no rates or rewards may be promised beyond approved terms."},
+  {"id": "P8", "name": "Account details check", "topic": "Service", "promotional": false, "needs": null,
+   "terms": "Confirm contact details and preferences; always allowed."}
+]

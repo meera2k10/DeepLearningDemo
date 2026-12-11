@@ -1,0 +1,534 @@
+{
+  "generated_at": "2026-11-27T10:00:00",
+  "version": "1.0",
+  "customers": [
+    {
+      "id": "PN",
+      "golden_id": "GC-00001",
+      "name": "Priya Nair",
+      "consent": {
+        "personalise": true,
+        "offers": true,
+        "credit_contact": true,
+        "linked_business": false
+      },
+      "consent_events": [
+        {
+          "flag": "personalise",
+          "value": true,
+          "ts": "2024-01-05T09:00:00"
+        },
+        {
+          "flag": "offers",
+          "value": true,
+          "ts": "2024-01-05T09:00:00"
+        },
+        {
+          "flag": "credit_contact",
+          "value": true,
+          "ts": "2024-01-05T09:00:00"
+        },
+        {
+          "flag": "linked_business",
+          "value": false,
+          "ts": "2024-01-05T09:00:00"
+        }
+      ],
+      "flags": "none",
+      "scenario": "S1 Salary moved elsewhere",
+      "source_records": "CB-1001, CRM-77"
+    },
+    {
+      "id": "DO",
+      "golden_id": "GC-00002",
+      "name": "Daniel Okafor",
+      "consent": {
+        "personalise": true,
+        "offers": true,
+        "credit_contact": true,
+        "linked_business": false
+      },
+      "consent_events": [
+        {
+          "flag": "personalise",
+          "value": true,
+          "ts": "2023-06-01T10:00:00"
+        },
+        {
+          "flag": "offers",
+          "value": true,
+          "ts": "2023-06-01T10:00:00"
+        },
+        {
+          "flag": "credit_contact",
+          "value": true,
+          "ts": "2023-06-01T10:00:00"
+        },
+        {
+          "flag": "linked_business",
+          "value": false,
+          "ts": "2023-06-01T10:00:00"
+        }
+      ],
+      "flags": "none",
+      "scenario": "S2 Home purchase signals",
+      "source_records": "CB-1002, CRM-78"
+    },
+    {
+      "id": "ER",
+      "golden_id": "GC-00003",
+      "name": "Elena Rossi",
+      "consent": {
+        "personalise": false,
+        "offers": false,
+        "credit_contact": true,
+        "linked_business": false
+      },
+      "consent_events": [
+        {
+          "flag": "personalise",
+          "value": true,
+          "ts": "2022-02-10T12:00:00"
+        },
+        {
+          "flag": "offers",
+          "value": true,
+          "ts": "2022-02-10T12:00:00"
+        },
+        {
+          "flag": "credit_contact",
+          "value": true,
+          "ts": "2022-02-10T12:00:00"
+        },
+        {
+          "flag": "linked_business",
+          "value": false,
+          "ts": "2022-02-10T12:00:00"
+        },
+        {
+          "flag": "personalise",
+          "value": false,
+          "ts": "2026-11-27T10:04:00"
+        },
+        {
+          "flag": "offers",
+          "value": false,
+          "ts": "2026-11-27T10:04:00"
+        }
+      ],
+      "flags": "none",
+      "scenario": "S3 Consent withdrawn mid-call",
+      "source_records": "CB-1003, CRM-79"
+    },
+    {
+      "id": "TB",
+      "golden_id": "GC-00004",
+      "name": "Tom Brennan",
+      "consent": {
+        "personalise": true,
+        "offers": true,
+        "credit_contact": true,
+        "linked_business": true
+      },
+      "consent_events": [
+        {
+          "flag": "personalise",
+          "value": true,
+          "ts": "2025-03-03T08:00:00"
+        },
+        {
+          "flag": "offers",
+          "value": true,
+          "ts": "2025-03-03T08:00:00"
+        },
+        {
+          "flag": "credit_contact",
+          "value": true,
+          "ts": "2025-03-03T08:00:00"
+        },
+        {
+          "flag": "linked_business",
+          "value": true,
+          "ts": "2025-03-03T08:00:00"
+        }
+      ],
+      "flags": "none",
+      "scenario": "S4 Linked business data",
+      "source_records": "CB-1004, CRM-80"
+    },
+    {
+      "id": "AK",
+      "golden_id": "GC-00005",
+      "name": "Aisha Karim",
+      "consent": {
+        "personalise": true,
+        "offers": true,
+        "credit_contact": true,
+        "linked_business": false
+      },
+      "consent_events": [
+        {
+          "flag": "personalise",
+          "value": true,
+          "ts": "2024-09-09T11:00:00"
+        },
+        {
+          "flag": "offers",
+          "value": true,
+          "ts": "2024-09-09T11:00:00"
+        },
+        {
+          "flag": "credit_contact",
+          "value": true,
+          "ts": "2024-09-09T11:00:00"
+        },
+        {
+          "flag": "linked_business",
+          "value": false,
+          "ts": "2024-09-09T11:00:00"
+        }
+      ],
+      "flags": "in_arrears, needs_extra_support",
+      "scenario": "S5 Vulnerable customer",
+      "source_records": "CB-1005, CRM-81"
+    },
+    {
+      "id": "OH",
+      "golden_id": "GC-00006",
+      "name": "Omar Haddad",
+      "consent": {
+        "personalise": true,
+        "offers": false,
+        "credit_contact": false,
+        "linked_business": false
+      },
+      "consent_events": [
+        {
+          "flag": "personalise",
+          "value": true,
+          "ts": "2019-01-10T09:00:00"
+        },
+        {
+          "flag": "offers",
+          "value": true,
+          "ts": "2019-01-10T09:00:00"
+        },
+        {
+          "flag": "credit_contact",
+          "value": true,
+          "ts": "2019-01-10T09:00:00"
+        },
+        {
+          "flag": "linked_business",
+          "value": false,
+          "ts": "2019-01-10T09:00:00"
+        },
+        {
+          "flag": "personalise",
+          "value": true,
+          "ts": "2024-07-02T09:00:00"
+        },
+        {
+          "flag": "offers",
+          "value": false,
+          "ts": "2024-07-02T09:00:00"
+        },
+        {
+          "flag": "credit_contact",
+          "value": false,
+          "ts": "2024-07-02T09:00:00"
+        },
+        {
+          "flag": "linked_business",
+          "value": false,
+          "ts": "2024-07-02T09:00:00"
+        }
+      ],
+      "flags": "none",
+      "scenario": "S6 Duplicate records merged",
+      "source_records": "CB-1006, CB-1906, CRM-82"
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "PN-1",
+      "customer": "PN",
+      "golden_id": "GC-00001",
+      "text": "Monthly salary of £3,850 has been paid into another bank since 28 Oct. It was paid here for 4 years.",
+      "source_system": "Transaction warehouse",
+      "source_ref": "SAL-2210",
+      "as_of_days": 3,
+      "consent_needed": "personalise",
+      "topic": "Retention"
+    },
+    {
+      "fact_id": "PN-2",
+      "customer": "PN",
+      "golden_id": "GC-00001",
+      "text": "Holds a current account, an easy-access saver (£12,400) and a credit card. Customer for 5 years.",
+      "source_system": "CRM",
+      "source_ref": "Product holdings",
+      "as_of_days": 60,
+      "consent_needed": null,
+      "topic": "Savings"
+    },
+    {
+      "fact_id": "PN-3",
+      "customer": "PN",
+      "golden_id": "GC-00001",
+      "text": "Easy-access saver pays 2.1%. The bank's 12-month fixed saver pays 4.3%.",
+      "source_system": "Transaction warehouse",
+      "source_ref": "SAV-0914",
+      "as_of_days": 7,
+      "consent_needed": "personalise",
+      "topic": "Savings"
+    },
+    {
+      "fact_id": "PN-4",
+      "customer": "PN",
+      "golden_id": "GC-00001",
+      "text": "Last contact: a marketing email 12 days ago, not opened. 1 contact in the last 30 days.",
+      "source_system": "CRM",
+      "source_ref": "Contact history",
+      "as_of_days": 12,
+      "consent_needed": null,
+      "topic": "Needs discovery"
+    },
+    {
+      "fact_id": "DO-1",
+      "customer": "DO",
+      "golden_id": "GC-00002",
+      "text": "Savings grew from £9,200 to £31,500 over 8 months through monthly transfers.",
+      "source_system": "Transaction warehouse",
+      "source_ref": "SAV-5531",
+      "as_of_days": 10,
+      "consent_needed": "personalise",
+      "topic": "Home purchase"
+    },
+    {
+      "fact_id": "DO-2",
+      "customer": "DO",
+      "golden_id": "GC-00002",
+      "text": "Payment of £420 to a property surveyor on 2 Nov.",
+      "source_system": "Transaction warehouse",
+      "source_ref": "PAY-7720",
+      "as_of_days": 21,
+      "consent_needed": "personalise",
+      "topic": "Home purchase"
+    },
+    {
+      "fact_id": "DO-3",
+      "customer": "DO",
+      "golden_id": "GC-00002",
+      "text": "Rent of £1,450 a month paid to the same landlord for 3 years.",
+      "source_system": "Transaction warehouse",
+      "source_ref": "DD-1180",
+      "as_of_days": 5,
+      "consent_needed": "personalise",
+      "topic": "Home purchase"
+    },
+    {
+      "fact_id": "DO-4",
+      "customer": "DO",
+      "golden_id": "GC-00002",
+      "text": "Current account in good standing: no arrears or overdraft use in 24 months.",
+      "source_system": "Core banking",
+      "source_ref": "Account standing",
+      "as_of_days": 1,
+      "consent_needed": null,
+      "topic": "Needs discovery"
+    },
+    {
+      "fact_id": "DO-5",
+      "customer": "DO",
+      "golden_id": "GC-00002",
+      "text": "Customer for 6 years. Holds a current account and a regular saver.",
+      "source_system": "CRM",
+      "source_ref": "Product holdings",
+      "as_of_days": 90,
+      "consent_needed": null,
+      "topic": "Savings"
+    },
+    {
+      "fact_id": "ER-1",
+      "customer": "ER",
+      "golden_id": "GC-00003",
+      "text": "A lump sum of £25,000 arrived on 15 Oct and is held in the current account.",
+      "source_system": "Transaction warehouse",
+      "source_ref": "CR-4402",
+      "as_of_days": 39,
+      "consent_needed": "personalise",
+      "topic": "Savings"
+    },
+    {
+      "fact_id": "ER-2",
+      "customer": "ER",
+      "golden_id": "GC-00003",
+      "text": "Current account balance £48,200, earning 0.1% interest.",
+      "source_system": "Transaction warehouse",
+      "source_ref": "BAL-0031",
+      "as_of_days": 1,
+      "consent_needed": "personalise",
+      "topic": "Savings"
+    },
+    {
+      "fact_id": "ER-3",
+      "customer": "ER",
+      "golden_id": "GC-00003",
+      "text": "Holds a current account, a credit card and a personal loan with £6,000 remaining.",
+      "source_system": "CRM",
+      "source_ref": "Product holdings",
+      "as_of_days": 30,
+      "consent_needed": null,
+      "topic": "Needs discovery"
+    },
+    {
+      "fact_id": "ER-4",
+      "customer": "ER",
+      "golden_id": "GC-00003",
+      "text": "Current account interest rate is 0.1% (variable).",
+      "source_system": "Product catalogue",
+      "source_ref": "Product terms",
+      "as_of_days": 1,
+      "consent_needed": null,
+      "topic": "Needs discovery"
+    },
+    {
+      "fact_id": "TB-1",
+      "customer": "TB",
+      "golden_id": "GC-00004",
+      "text": "Holds a personal current account and is listed as owner of a linked small business.",
+      "source_system": "Relationship graph",
+      "source_ref": "BIZ-01",
+      "as_of_days": 30,
+      "consent_needed": "linked_business",
+      "topic": "Business banking"
+    },
+    {
+      "fact_id": "TB-2",
+      "customer": "TB",
+      "golden_id": "GC-00004",
+      "text": "Business receipts into the linked business account were uneven over the last 3 months.",
+      "source_system": "Relationship graph",
+      "source_ref": "ACC-BIZ-01",
+      "as_of_days": 7,
+      "consent_needed": "linked_business",
+      "topic": "Business banking"
+    },
+    {
+      "fact_id": "AK-1",
+      "customer": "AK",
+      "golden_id": "GC-00005",
+      "text": "Two missed loan repayments in the last 60 days.",
+      "source_system": "Collections",
+      "source_ref": "Arrears flag",
+      "as_of_days": 2,
+      "consent_needed": null,
+      "topic": "Needs discovery"
+    },
+    {
+      "fact_id": "AK-2",
+      "customer": "AK",
+      "golden_id": "GC-00005",
+      "text": "Customer flagged as needing extra support.",
+      "source_system": "Vulnerability register",
+      "source_ref": "Support flag",
+      "as_of_days": 5,
+      "consent_needed": null,
+      "topic": "Needs discovery"
+    },
+    {
+      "fact_id": "OH-1",
+      "customer": "OH",
+      "golden_id": "GC-00006",
+      "text": "Two core-banking records matched on national ID and merged into one golden record.",
+      "source_system": "MDM hub",
+      "source_ref": "Match log",
+      "as_of_days": 1,
+      "consent_needed": null,
+      "topic": "Needs discovery"
+    },
+    {
+      "fact_id": "OH-2",
+      "customer": "OH",
+      "golden_id": "GC-00006",
+      "text": "Current address taken from the newer record (most recent source wins).",
+      "source_system": "MDM hub",
+      "source_ref": "Survivorship rule",
+      "as_of_days": 1,
+      "consent_needed": null,
+      "topic": "Needs discovery"
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "id": "N1",
+      "title": "Salary switch retention playbook",
+      "text": "When a salary credit moves to another bank, ask what prompted the move and what would bring it back. Do not promise rates or benefits that are not in approved product terms."
+    },
+    {
+      "id": "N2",
+      "title": "Fixed saver product terms",
+      "text": "The 12-month fixed saver pays a fixed rate for the term. Early access is not allowed. Rates must be quoted from current product terms only."
+    },
+    {
+      "id": "N3",
+      "title": "Home purchase conversation guide",
+      "text": "For customers showing home-purchase signals, discuss timeline, deposit and budget before any borrowing. Affordability is assessed by the lending team, not in the conversation."
+    },
+    {
+      "id": "N4",
+      "title": "Marketing and consent policy",
+      "text": "If consent to offers is withdrawn, no promotional topic may be raised. Needs-discovery questions remain allowed. Customer choice overrides business value."
+    },
+    {
+      "id": "N5",
+      "title": "Supporting customers in difficulty",
+      "text": "Customers in arrears or flagged as needing extra support must not be offered credit or sales products. Ask supportive questions and refer to the support team."
+    },
+    {
+      "id": "N6",
+      "title": "Business banking cash-flow guide",
+      "text": "For owners of a linked business, ask about seasonality of receipts and payment timing before suggesting any business product. Linked data needs separate consent."
+    },
+    {
+      "id": "N7",
+      "title": "Evidence protocol",
+      "text": "Every suggested question must cite the fact or note IDs it relies on. If evidence is missing, ask a question instead of stating a fact."
+    }
+  ],
+  "consent_flags": {
+    "personalise": "Use my transactions to personalise",
+    "offers": "Receive offers",
+    "credit_contact": "Credit-related contact",
+    "linked_business": "Use linked business data"
+  },
+  "topics": [
+    "Retention",
+    "Savings",
+    "Home purchase",
+    "Needs discovery",
+    "Business banking",
+    "Credit and borrowing"
+  ],
+  "promotional_topics": [
+    "Business banking",
+    "Credit and borrowing",
+    "Home purchase",
+    "Retention",
+    "Savings"
+  ],
+  "data_quality": {
+    "Source records": 329,
+    "Golden customers": 307,
+    "Duplicate records removed": 22,
+    "Duplicate rate before MDM": "6.7%",
+    "Records waiting for steward review": 1,
+    "Auto-merge rate (CRM records)": "95%",
+    "Fact completeness (all required fields)": "100%",
+    "Facts with a source reference": "100%",
+    "Stale facts (> 90 days)": 0,
+    "Demo customers with consent on record": "6/6",
+    "Unique fact IDs": "Yes"
+  }
+}
