@@ -161,17 +161,33 @@ def arbitrate(questions, mdm, said, retriever, vulnerable, top=3):
 # ---------------------------------------------------------------- LLM on Groq
 def groq_chat(key, model, prompt, temperature=0.0, max_tokens=300, json_mode=False):
     t0 = time.time()
-    body = {"model": model, "temperature": temperature, "max_tokens": max_tokens, "seed": 42,
+    body = {"model": model, "temperature": temperature, "max_tokens": max_tokens,
             "messages": [{"role": "user", "content": prompt}]}
     if json_mode:
         body["response_format"] = {"type": "json_object"}
-    r = requests.post(GROQ_CHAT, headers={"Authorization": f"Bearer {key}"}, json=body, timeout=60)
-    r.raise_for_status()
+    r = requests.post(GROQ_CHAT, headers={"Authorization": f"Bearer {key.strip()}"}, json=body, timeout=60)
+    if r.status_code != 200:
+        try:
+            msg = r.json().get("error", {}).get("message", r.text)
+        except Exception:
+            msg = r.text
+        raise RuntimeError(f"Groq {r.status_code}: {msg[:200]}")
     return r.json()["choices"][0]["message"]["content"].strip(), round(time.time() - t0, 2)
 
 
+def groq_models(key):
+    """Chat models this key can use (so the dropdown never offers a model that 404s)."""
+    r = requests.get("https://api.groq.com/openai/v1/models", headers={"Authorization": f"Bearer {key.strip()}"}, timeout=20)
+    r.raise_for_status()
+    ids = sorted(m["id"] for m in r.json().get("data", []) if m.get("active", True))
+    skip = ("whisper", "guard", "tts", "playai", "orpheus", "distil", "safeguard")
+    chat = [i for i in ids if not any(s in i.lower() for s in skip)]
+    pref = ["llama-3.1-8b-instant", "llama-3.3-70b-versatile", "openai/gpt-oss-20b", "openai/gpt-oss-120b"]
+    return [p for p in pref if p in chat] + [i for i in chat if i not in pref]
+
+
 def groq_transcribe(key, audio_bytes, filename="speech.wav"):
-    r = requests.post(GROQ_AUDIO, headers={"Authorization": f"Bearer {key}"},
+    r = requests.post(GROQ_AUDIO, headers={"Authorization": f"Bearer {key.strip()}"},
                       files={"file": (filename, audio_bytes)},
                       data={"model": "whisper-large-v3-turbo", "language": "en"}, timeout=60)
     r.raise_for_status()

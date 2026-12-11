@@ -69,7 +69,16 @@ with st.sidebar:
     if not key:
         key = st.text_input("Groq API key (not saved)", type="password")
     LIVE = bool(key)
-    model = st.selectbox("LLM (on Groq)", ["llama-3.1-8b-instant", "llama-3.3-70b-versatile"], index=0)
+    models, model_note = ["llama-3.1-8b-instant", "llama-3.3-70b-versatile"], ""
+    if LIVE:
+        try:
+            models = mc.groq_models(key) or models
+            model_note = f"{len(models)} models available to this key"
+        except Exception as e:
+            model_note = f"Could not list models ({e}); check the key."
+    model = st.selectbox("LLM (on Groq)", models, index=0)
+    if model_note:
+        st.caption(model_note)
     temperature = st.slider("Temperature", 0.0, 1.0, 0.0, 0.1)
     use_llm_consent = st.toggle("LLM consent classifier", value=LIVE, disabled=not LIVE)
     st.caption(("🟢 Live LLM: " + model) if LIVE else "⚪ No key: rule-based fallback (no LLM)")
@@ -295,7 +304,8 @@ with ai:
         if not r["top"]:
             st.error("No question passed the guard — the RM gets nothing rather than something unsafe.")
         for i, q in enumerate(r["top"], 1):
-            st.success(f"**{i}.** {q['text']}  \n<span style='font-size:12px'>score {q['score']} · fit {q['fit']} · freshness {q['freshness']} · evidence {q['evidence']}</span>", icon="✅")
+            st.success(f"**{i}.** {q['text']}", icon="✅")
+            st.caption(f"Arbiter score {q['score']} · fit {q['fit']} · freshness {q['freshness']} · evidence {q['evidence']}")
         blocked = [q for q in r["checked"] if not q["passed"]]
         for q in blocked:
             st.error(f"Blocked by guard ({q['reason']}): {q['text']}")
