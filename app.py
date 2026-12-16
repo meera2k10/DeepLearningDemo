@@ -99,6 +99,7 @@ with st.sidebar:
         st.caption(model_note)
     temperature = st.slider("Temperature", 0.0, 1.0, 0.0, 0.1)
     use_llm_consent = st.toggle("LLM consent classifier", value=LIVE, disabled=not LIVE)
+    voice_on = st.toggle("🔊 Speak demo lines aloud", value=True, help="Each ▶ Next demo line is read out: RM in a British voice, customer in another accent.")
     st.caption(("🟢 Live LLM: " + model) if LIVE else "⚪ No key: rule-based fallback (no LLM)")
     st.caption(f"MDM data: {DATA_SRC} · retriever: {RET.mode}")
     st.divider()
@@ -133,6 +134,17 @@ if "cust" not in st.session_state:
     reset("PN")
 S = st.session_state
 c = CUST[S.cust]
+
+
+# ------------------------------------------------------------------ voice
+@st.cache_data(show_spinner=False)
+def tts_mp3(text, who):
+    """Text-to-speech for the demo call (gTTS). RM and customer get different accents."""
+    import io
+    from gtts import gTTS
+    buf = io.BytesIO()
+    gTTS(text=text.replace("£", " pounds "), lang="en", tld="co.uk" if who == "r" else "com.au").write_to_fp(buf)
+    return buf.getvalue()
 
 
 # ------------------------------------------------------------------ pipeline
@@ -349,9 +361,22 @@ with call:
         S.line += 1
         if S.line == 1:
             S.transcript.append(("r", text))
+            S.speak = ("r", text)
         else:
             customer_says(text)
+            S.speak = ("c", text)
         st.rerun()
+    if voice_on and S.get("speak"):
+        who_s, text_s = S.speak
+        try:
+            st.audio(tts_mp3(text_s, who_s), format="audio/mp3", autoplay=True)
+            st.caption(f"🔊 {'RM' if who_s == 'r' else c['name'].split()[0]} speaking")
+        except Exception as e:
+            # Fallback: the browser's own voice (works in Chrome/Edge after a click)
+            components.html("<script>const u=new SpeechSynthesisUtterance(" + json.dumps(text_s) + ");u.rate=1.02;"
+                            "(window.parent.speechSynthesis||window.speechSynthesis).speak(u);</script>", height=0)
+            st.caption(f"🔊 Browser voice used ({type(e).__name__} from the voice service).")
+        S.speak = None
     if b2.button("↺ Reset call", width="stretch"):
         reset(c["id"])
         st.rerun()
