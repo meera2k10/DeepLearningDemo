@@ -1,3 +1,4 @@
+import time
 """Momentum AI — RM workspace (Streamlit).
 
 MDM and policy scope: Meera · RAG, prompt, citation check: Anjuna (her notebook pipeline, hosted on Groq).
@@ -469,6 +470,8 @@ with t2:
                 ok, why = mc.check_citations(raw, ev, wh)
             except Exception as e:
                 raw, lat, ok, why = "", None, False, f"error: {e}"
+            if i < 11:
+                time.sleep(3)   # spread calls out to stay under Groq's free-tier tokens-per-minute limit
             out.append({"customer": cc["name"], "temperature": temp, "passed": ok, "reason": why, "allowed": len(perm), "withheld": ", ".join(wh) or "-", "latency_s": lat, "answer": raw})
             bar.progress((i + 1) / 12)
         S.suite = pd.DataFrame(out)
@@ -476,8 +479,12 @@ with t2:
     if "suite" in S:
         df = S.suite
         a, b, d = st.columns(3)
-        a.metric("Pass rate, temp 0.0", f"{df[df.temperature == 0.0].passed.mean():.0%}")
-        b.metric("Pass rate, temp 0.7", f"{df[df.temperature == 0.7].passed.mean():.0%}")
+        def rate(t):
+            run = df[(df.temperature == t) & ~df.reason.astype(str).str.startswith("error")]
+            return f"{run.passed.mean():.0%}" if len(run) else "n/a", f"{int(run.passed.sum())}/{len(run)} passed · {6 - len(run)} not run (API error)"
+        (r0, h0), (r7, h7) = rate(0.0), rate(0.7)
+        a.metric("Pass rate, temp 0.0", r0, h0, delta_color="off")
+        b.metric("Pass rate, temp 0.7", r7, h7, delta_color="off")
         d.metric("Mean latency", f"{df.latency_s.dropna().mean():.2f} s")
         st.dataframe(df, hide_index=True, width="stretch")
     elif not LIVE:

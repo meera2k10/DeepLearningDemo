@@ -167,7 +167,15 @@ def groq_chat(key, model, prompt, temperature=0.0, max_tokens=1500, json_mode=Fa
         body["response_format"] = {"type": "json_object"}
     if "gpt-oss" in model:
         body["reasoning_effort"] = "low"   # reasoning models: keep the thinking short so the answer fits
-    r = requests.post(GROQ_CHAT, headers={"Authorization": f"Bearer {key.strip()}"}, json=body, timeout=60)
+    for attempt in range(5):   # free tier: on 429 (rate limit) wait and retry instead of failing
+        t0 = time.time()
+        r = requests.post(GROQ_CHAT, headers={"Authorization": f"Bearer {key.strip()}"}, json=body, timeout=60)
+        if r.status_code != 429:
+            break
+        wait = r.headers.get("retry-after")
+        m = re.search(r"try again in ([\d.]+)s", r.text)
+        wait = float(wait) if wait else (float(m.group(1)) if m else 10.0)
+        time.sleep(min(wait + 1, 60))
     if r.status_code != 200:
         try:
             msg = r.json().get("error", {}).get("message", r.text)
